@@ -1,0 +1,339 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Geeta Nain, PhD</title>
+<meta name="description" content="Dr. Geeta Nain, atmospheric scientist and educator: tropical-cyclone dynamics, AI forecasting, hurricane wind and storm-surge hazard, coupled ocean–wave–atmosphere physics and physics-guided machine learning.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ccircle cx='32' cy='32' r='29' fill='%23F6F4EE' stroke='%230E2A47' stroke-width='3'/%3E%3Cpath d='M9 46 C14 45 17 20 22 17 C27 15 31 28 38 34 C44 39 50 41 55 42' fill='none' stroke='%2312737A' stroke-width='4' stroke-linecap='round'/%3E%3Ccircle cx='22.4' cy='17' r='4.4' fill='%23E8893A'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600&family=Inter:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+/* VOICE  occasion: a researcher's personal site, calm, precise, credible
+   IDEA   a hurricane hazard chart: the storm seen from above, and the wind profile her work corrects
+   PICTURE full-bleed storm spiral in the hero; a live wind-profile figure in the research band
+   COLOUR Deep Storm ground, Gulf Teal + Surge Blue working colours, Warning Amber on one thing per view
+   TYPE   Fraunces display + Inter text, Plex Mono for model names only
+   LAYOUT hero = storm full bleed, name in its lower-left quiet corner; bands below, stack under 600px */
+:root{color-scheme:light dark;--bg:light-dark(#F6F4EE,#0A1726);--ink:light-dark(#14202C,#E9EEF2);--mute:light-dark(#4A5A6A,#A6B4C2);--storm:#0E2A47;--teal:light-dark(#12737A,#4FC1C6);--surge:#3FA7C9;--amber:#E8893A;--card:light-dark(#FFFFFF,#10233A);--line:light-dark(#DCD9D0,#22384F);--tint:light-dark(#E7EEEE,#0F2033)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:72px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.6 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Fraunces,Georgia,serif;font-weight:600;line-height:1.08;letter-spacing:-.02em;text-wrap:balance;margin:0}
+h2{font-size:clamp(30px,4vw,44px)}h3{font-size:22px}
+p{margin:0 0 14px;max-width:68ch}
+a{color:var(--teal);text-underline-offset:3px}
+a:focus-visible,button:focus-visible{outline:3px solid var(--amber);outline-offset:3px;border-radius:4px}
+.band{padding-block:clamp(40px,6vw,88px);padding-inline:max(5vw,16px)}
+.wrap{max-width:1240px;margin:0 auto}
+.lead{font-size:18px;color:var(--mute);max-width:62ch}
+.mono{font-family:"IBM Plex Mono",ui-monospace,monospace;font-size:14px}
+/* nav */
+nav{position:sticky;top:0;z-index:5;background:color-mix(in srgb,var(--storm) 94%,transparent);backdrop-filter:blur(6px);color:#E9EEF2}
+nav .wrap{display:flex;align-items:center;gap:20px;flex-wrap:wrap;padding:12px max(5vw,16px);max-width:none}
+.brand{display:flex;align-items:center;gap:10px;color:#fff;text-decoration:none;font-family:Fraunces,Georgia,serif;font-size:20px;font-weight:600;margin-right:auto}
+.brand svg{width:34px;height:34px}
+nav ul{display:flex;gap:4px 18px;list-style:none;margin:0;padding:0;flex-wrap:wrap}
+nav ul a{color:#C9D6E2;text-decoration:none;font-size:15px;padding:10px 0;display:inline-block}
+nav ul a:hover{color:#fff}
+/* hero */
+.hero{position:relative;background:var(--storm);color:#F2F5F7;min-height:min(86svh,780px);display:grid;align-items:end;overflow:hidden}
+.hero svg.storm{position:absolute;inset:0;width:100%;height:100%}
+.hero .txt{position:relative;padding:clamp(28px,5vw,72px) max(5vw,16px);max-width:760px}
+.hero h1{font-size:clamp(44px,7vw,84px);margin-bottom:14px}
+.hero .role{font-size:clamp(18px,2.2vw,22px);color:#CFE3EA;margin-bottom:22px;max-width:44ch}
+.hero .tag{font-family:Fraunces,Georgia,serif;font-size:clamp(20px,2.4vw,26px);color:#fff;margin-bottom:26px}
+.btns{display:flex;flex-wrap:wrap;gap:12px}
+.btn{display:inline-flex;align-items:center;min-height:46px;padding:0 20px;border-radius:999px;font-weight:600;text-decoration:none;font-size:15px}
+.btn.pri{background:var(--amber);color:#1A1205}
+.btn.sec{border:1.5px solid #7FA9C4;color:#fff}
+.facts{position:relative;display:grid;grid-template-columns:repeat(auto-fit,minmax(11em,1fr));gap:1px;background:#1E4065;border-top:1px solid #1E4065}
+.facts div{background:#0B2240;padding:18px max(2vw,16px)}
+.facts b{display:block;font-family:Fraunces,Georgia,serif;font-size:30px;color:#fff;white-space:nowrap}
+.facts span{color:#A9C2D4;font-size:14px}
+/* research */
+.rgrid{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:clamp(24px,4vw,56px);align-items:start;margin-top:30px}
+.fig{position:relative;min-height:360px;background:var(--card);border:1px solid var(--line);border-radius:14px}
+.fig svg{position:absolute;inset:0;width:100%;height:100%}
+.fig svg text{font:13px Inter,sans-serif;fill:var(--mute);paint-order:stroke;stroke:var(--card);stroke-width:4px}
+.figcap{font-size:13.5px;color:var(--mute);margin-top:10px}
+.pillars{display:grid;gap:18px}
+.pillar{padding:20px 22px;background:var(--card);border:1px solid var(--line);border-radius:14px}
+.pillar h3{margin-bottom:8px}
+.pillar p{margin:0;color:var(--ink)}
+.pillar .mono{color:var(--teal);display:block;margin-top:10px}
+/* publications */
+.pubs{background:var(--bg)}
+.plist{list-style:none;margin:26px 0 0;padding:0;display:grid;gap:14px}
+.plist li{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:8px 20px;padding:20px 22px;background:var(--card);border:1px solid var(--line);border-radius:14px}
+.plist .t{font-family:Fraunces,Georgia,serif;font-size:20px;line-height:1.25;color:var(--ink)}
+.plist .a{color:var(--mute);font-size:15px;grid-column:1}
+.chip{align-self:start;white-space:nowrap;font-size:13px;font-weight:600;padding:5px 12px;border-radius:999px;background:color-mix(in srgb,var(--teal) 14%,transparent);color:var(--teal)}
+.honors{display:grid;grid-template-columns:repeat(auto-fit,minmax(16em,1fr));gap:14px;margin-top:30px}
+.honor{padding:18px 20px;border-left:4px solid var(--surge);background:var(--card);border-radius:0 12px 12px 0}
+.honor.top{border-left-color:var(--amber)}
+.honor b{display:block;margin-bottom:4px}
+.honor span{color:var(--mute);font-size:15px}
+/* path */
+.path{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));margin-top:34px;position:relative}
+.path::before{content:"";position:absolute;left:0;right:0;top:15px;height:3px;background:linear-gradient(90deg,var(--surge),var(--teal))}
+.stop{position:relative;padding:40px 18px 0 0}
+.stop::before{content:"";position:absolute;top:6px;left:0;width:21px;height:21px;border-radius:50%;background:var(--bg);border:4px solid var(--teal)}
+.stop.now::before{border-color:var(--amber);background:var(--amber)}
+.stop .yr{font-family:"IBM Plex Mono",monospace;font-size:14px;color:var(--teal);white-space:nowrap}
+.stop h3{font-size:19px;margin:6px 0 6px}
+.stop p{font-size:15px;color:var(--mute);margin:0}
+/* toolkit */
+.kit{display:grid;grid-template-columns:repeat(auto-fit,minmax(15em,1fr));gap:14px;margin-top:28px}
+.kit div{padding:18px 20px;border:1px solid var(--line);border-radius:12px;background:var(--card)}
+.kit b{display:block;margin-bottom:6px}
+.kit span{color:var(--mute);font-size:15px}
+/* about */
+.about{display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,1fr);gap:clamp(24px,4vw,56px);margin-top:26px}
+.edu{list-style:none;margin:0;padding:0;display:grid;gap:14px}
+.edu li{padding-bottom:14px;border-bottom:1px solid var(--line)}
+.edu b{display:block}
+.edu span{color:var(--mute);font-size:15px}
+/* contact */
+.contact{background:var(--storm);color:#E9EEF2}
+.contact h2{color:#fff}
+.contact p{color:#C3D3E0}
+.contact .btn.sec{border-color:#7FA9C4}
+footer{background:#081A2E;color:#93A8BA;font-size:14px;padding:22px max(5vw,16px)}
+footer .wrap{display:flex;flex-wrap:wrap;gap:10px 24px;justify-content:space-between}
+@media(max-width:900px){.rgrid,.about{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:720px){.path{grid-template-columns:minmax(0,1fr);gap:8px}.path::before{left:9px;right:auto;top:0;bottom:0;width:3px;height:auto;background:linear-gradient(180deg,var(--surge),var(--teal))}.stop{padding:0 0 18px 40px}.stop::before{top:2px}}
+@media(max-width:600px){nav ul{gap:2px 14px}nav ul a{font-size:14px}.plist li{grid-template-columns:minmax(0,1fr)}.hero{min-height:620px}.fig{min-height:300px}}
+@media(prefers-reduced-motion:reduce){.spin{animation:none!important}html{scroll-behavior:auto}}
+@keyframes spin{to{transform:rotate(-360deg)}}
+.spin{transform-box:view-box;animation:spin 240s linear infinite}
+</style>
+</head>
+<body>
+<nav aria-label="Main">
+  <div class="wrap">
+    <a class="brand" href="#top" aria-label="Geeta Nain, home">
+      <svg viewBox="0 0 64 64" aria-hidden="true"><circle cx="32" cy="32" r="29" fill="none" stroke="#E9EEF2" stroke-width="2.5"/><path d="M9 46 C14 45 17 20 22 17 C27 15 31 28 38 34 C44 39 50 41 55 42" fill="none" stroke="#4FC1C6" stroke-width="3.4" stroke-linecap="round"/><circle cx="22.4" cy="17" r="3.8" fill="#E8893A"/></svg>
+      Geeta Nain
+    </a>
+    <ul>
+      <li><a href="#research">Research</a></li>
+      <li><a href="#teaching">Teaching</a></li>
+      <li><a href="#publications">Publications</a></li>
+      <li><a href="#path">Experience</a></li>
+      <li><a href="#about">About</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </div>
+</nav>
+
+<header class="hero" id="top">
+  <svg class="storm" id="storm" viewBox="0 0 1600 900" preserveAspectRatio="xMidYMid slice" aria-hidden="true"></svg>
+  <div class="txt">
+    <h1>Dr. Geeta Nain</h1>
+    <p class="role">Atmospheric scientist and educator working on tropical-cyclone dynamics, AI and physics-guided forecasting of extreme wind, and storm-surge hazard.</p>
+    <p class="tag">Physics-guided AI for forecasting extreme weather.</p>
+    <div class="btns">
+      <a class="btn pri" href="#research">See the research</a>
+      <a class="btn sec" href="#teaching">Teaching</a>
+    </div>
+  </div>
+  <div class="facts" aria-label="At a glance">
+    <div><b>4 years</b><span>building catastrophe models at Moody's RMS</span></div>
+    <div><b>39 storms</b><span>used to test Holland, CLE15 and GAHM wind models</span></div>
+    <div><b>PhD 2026</b><span>Atmospheric Science, Michigan Tech with Argonne</span></div>
+    <div><b>1st place</b><span>AMS Hurricanes and Tropical Meteorology poster, 2026</span></div>
+  </div>
+</header>
+
+<main>
+<section class="band" id="research">
+  <div class="wrap">
+    <h2>Forecasts and hazard models get storm structure wrong. My work traces where, and fixes it.</h2>
+    <p class="lead" style="margin-top:14px">Forecasters, coastal planners and engineers rely on simplified wind fields. I connect synoptic and mesoscale storm physics to those models, use physics-guided AI to correct them, and follow the errors all the way to storm-surge risk.</p>
+    <div class="rgrid">
+      <div>
+        <div class="fig" id="prof" role="img" aria-label="Illustration of a hurricane radial wind profile: a parametric curve peaks further out and lower than an observed profile, and the shaded gap between them is the bias that carries into storm-surge estimates."><svg id="profsvg"></svg></div>
+        <p class="figcap">Illustrative radial wind profiles. When a parametric model places the peak wind at the wrong radius or decays too fast, the shaded error flows into surge height and footprint.</p>
+      </div>
+      <div class="pillars">
+        <article class="pillar">
+          <h3>Synoptic and mesoscale controls on storm structure</h3>
+          <p>How errors in storm size, radius of maximum wind and radial decay propagate into near-field, far-field and along-coast surge, validated against NOAA tide gauges.</p>
+          <span class="mono">Holland · CLE15 · GAHM · Rmax/R17 · Rossby scaling · ADCIRC</span>
+        </article>
+        <article class="pillar">
+          <h3>Coupled air–sea processes in extreme winds</h3>
+          <p>Multi-storm coupled experiments that isolate ocean cooling, wave roughness, sea spray and mixing as controls on intensity, wind footprints and offshore wind loads.</p>
+          <span class="mono">WRF · FVCOM · SWAN · ALCF Polaris</span>
+        </article>
+        <article class="pillar">
+          <h3>Physics-guided AI forecasting</h3>
+          <p>A two-stage multimodal framework that learns parametric-model errors from airborne radar, then boundary-layer-to-surface wind reduction constrained by satellite SAR, with storm-held-out tests and SHAP.</p>
+          <span class="mono">TDR · SAR · XGBoost · PyTorch · SHAP</span>
+        </article>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="band" id="teaching" style="background:var(--tint)">
+  <div class="wrap">
+    <h2>Teaching weather the way it is forecast and used</h2>
+    <p class="lead" style="margin-top:14px">I want students to learn meteorology from real storms, real forecasting tools and real decisions, the way I learned it in industry and research.</p>
+    <div class="kit">
+      <div><b>Synoptic meteorology</b><span>Weather-map analysis, steering flow and midlatitude and tropical systems, taught through case studies such as Hurricanes Henri and Delta.</span></div>
+      <div><b>Forecasting and forecast lab</b><span>Ensemble and probabilistic forecasting, verification with METplus, and coaching teams for a national forecasting contest.</span></div>
+      <div><b>Dynamic and mesoscale meteorology</b><span>Balanced flow, vorticity and angular momentum, boundary layers, tropical cyclones and severe winds, with hands-on WRF runs.</span></div>
+      <div><b>AI for weather and climate</b><span>A new course on machine-learning weather models, physics-guided learning and interpretable AI, built on open Python notebooks.</span></div>
+    </div>
+    <h3 style="margin-top:40px">Research directions with students</h3>
+    <div class="kit">
+      <div><b>How good are AI weather models at storms?</b><span>Verifying AI forecast models against radar, satellite and best-track data for tropical-cyclone track, structure and peak winds.</span></div>
+      <div><b>Physics-guided correction of extreme winds</b><span>Extending my two-stage framework to correct near-surface winds in AI and numerical forecasts, including West Coast wind and fire-weather events.</span></div>
+      <div><b>Open tools for learning</b><span>Student-built, reproducible forecast-verification pipelines that become course material and conference posters.</span></div>
+    </div>
+  </div>
+</section>
+
+<section class="band pubs" id="publications">
+  <div class="wrap">
+    <h2>Selected work</h2>
+    <ul class="plist">
+      <li><span class="t">Bias Propagation from Parametric Wind Models to Storm Surge Estimates in Tropical Cyclones</span><span class="chip">Prepared for JGR: Oceans</span><span class="a">Nain G., Xue P., Pringle W., Wang J. (2026)</span></li>
+      <li><span class="t">Physics-Guided Multimodal Learning of Tropical Cyclone Wind Structure from Airborne Radar and Satellite Observations</span><span class="chip">Submitted, AGU26 NH012</span><span class="a">Nain G., Xue P., Pringle W., Witte M., Kumar S. (2026)</span></li>
+      <li><span class="t">Fully Coupled High-Resolution Atmosphere–Ocean–Wave Simulations of Hurricane Henri (2021): Implications for Offshore Load Assessments</span><span class="chip">Wind Energy Science Discussions</span><span class="a">Nain G., Xue P., Pringle W., Jung C., Chenfu H., Wang J. (2026)</span></li>
+      <li><span class="t">Coupled Ocean–Wave–Atmosphere Controls on Hurricane Structure</span><span class="chip">In preparation, JGR: Atmospheres</span><span class="a">Nain G. et al. (2026)</span></li>
+    </ul>
+    <h3 style="margin-top:40px">Talks and conference presentations</h3>
+    <div class="kit">
+      <div><b>2026 · 37th AMS Conference on Hurricanes and Tropical Meteorology</b><span>Coupled ocean–wave–atmosphere feedbacks shaping the wind structure of Hurricane Delta (2020), first-place student poster. Leveraging synthetic aperture radar and machine learning to refine tropical-cyclone surface winds.</span></div>
+      <div><b>2025 · AMS Annual Meeting and NAWEA/WindTech</b><span>Large-scale control of extreme tropical-cyclone seasons (105th AMS Annual Meeting). Ocean and wave-induced feedback on hurricane wind structure (NAWEA/WindTech).</span></div>
+      <div><b>2024 · AGU Fall Meeting and AOFD</b><span>Parametric wind forcing impacts on modeled storm surge. Hurricane-induced extreme winds at turbine hub height. Dynamic steering-flow track uncertainty (Atmospheric and Oceanic Fluid Dynamics).</span></div>
+      <div><b>2022–2023 · AGU and AMS</b><span>Physical consistency of synthetic tracks, surge-risk sensitivity, forecast verification metrics and the Hurricane Risk Calculator with NCAR RAL.</span></div>
+    </div>
+    <div class="honors">
+      <div class="honor"><b>Graduate Research Fellowship</b><span>Argonne National Laboratory, supporting doctoral research 2022–2026</span></div>
+      <div class="honor top"><b>First Place, Outstanding Student Poster</b><span>37th AMS Conference on Hurricanes and Tropical Meteorology, 2026, coupled feedbacks in Hurricane Delta</span></div>
+      <div class="honor"><b>First Place, Graduate Research Colloquium</b><span>Michigan Tech poster competition, 2025</span></div>
+      <div class="honor"><b>Top-10 Semifinalist, 3MT</b><span>Michigan Tech, 2024 and 2025</span></div>
+      <div class="honor"><b>Outstanding Graduate Award</b><span>Geodata Science, Purdue University, 2022</span></div>
+    </div>
+  </div>
+</section>
+
+<section class="band" id="path" style="background:var(--tint)">
+  <div class="wrap">
+    <h2>From industry models to the physics behind them</h2>
+    <div class="path">
+      <div class="stop"><span class="yr">2014–2018</span><h3>Moody's RMS</h3><p>Senior Modeling Analyst. Hazard components for North Atlantic hurricane and Asia-Pacific typhoon models; wind fields for 10,000-year event sets; MIKE 21 surge.</p></div>
+      <div class="stop"><span class="yr">2018–2022</span><h3>Purdue University</h3><p>Research Assistant. Statistical track models; probabilistic forecasts with NCAR RAL; mid-century U.S. surge risk with Argonne and industry.</p></div>
+      <div class="stop"><span class="yr">2022–2026</span><h3>Michigan Tech and Argonne</h3><p>Predoctoral research appointee. Parametric wind evaluation, coupled WRF–FVCOM–SWAN modeling and physics-guided ML on ALCF systems.</p></div>
+      <div class="stop now"><span class="yr">Next</span><h3>Teaching and research faculty</h3><p>Building a student-centred program in synoptic meteorology, forecasting and physics-guided AI.</p></div>
+    </div>
+    <div class="kit">
+      <div><b>Modeling</b><span>WRF, ADCIRC, FVCOM, SWAN, MIKE 21, CLIMADA, parametric wind and stochastic track models</span></div>
+      <div><b>Machine learning</b><span>XGBoost, neural networks, PyTorch, TensorFlow, SHAP</span></div>
+      <div><b>Data and HPC</b><span>Python, R, MATLAB, Fortran, NetCDF, SLURM, MPI, ALCF Polaris</span></div>
+      <div><b>Geospatial and risk</b><span>ArcGIS, QGIS, RiskLink, METplus, return-period mapping, uncertainty quantification</span></div>
+    </div>
+  </div>
+</section>
+
+<section class="band" id="about">
+  <div class="wrap">
+    <h2>About</h2>
+    <div class="about">
+      <div>
+        <p>I'm an atmospheric scientist who studies how hurricanes are represented in the models that drive coastal risk decisions. My path into research began in industry: as a Senior Modeling Analyst at Moody's RMS, I developed and calibrated hazard components for operational hurricane and typhoon catastrophe models.</p>
+        <p>That work raised the questions behind my PhD at Michigan Technological University, in collaboration with Argonne National Laboratory. My dissertation, <em>Advancing Hurricane Wind Modeling: Parametric Evaluation, Ocean–Wave Interactions, and Machine Learning–Based Bias Correction</em>, follows wind-structure errors from radar and satellite observations through coupled physics to storm-surge risk.</p>
+        <p>I care about research that people can use. As a Distinguished Toastmaster and Professional Development Chair of Michigan Tech's Graduate Student Government, I lead programs on research communication and career development.</p>
+      </div>
+      <ul class="edu">
+        <li><b>Ph.D., Atmospheric Science</b><span>Michigan Technological University, 2026</span></li>
+        <li><b>Professional M.S., Geodata Science</b><span>Purdue University, 2022 · Computational Interdisciplinary Graduate Certificate</span></li>
+        <li><b>M.Tech., Earth System Science and Technology</b><span>IIT Kharagpur, 2014 · Thesis: statistical downscaling of Indian summer monsoon rainfall</span></li>
+        <li><b>B.Tech., Aeronautical Engineering</b><span>BBDNIT Lucknow, 2012</span></li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section class="band contact" id="contact">
+  <div class="wrap">
+    <h2>Let's work together</h2>
+    <p style="margin-top:14px">I'm seeking faculty roles in meteorology and climate science, and welcome research collaborations on AI forecasting, tropical cyclones and extreme-wind hazards.</p>
+    <div class="btns">
+      <a class="btn pri" href="https://www.linkedin.com/in/geeta-nain">Connect on LinkedIn</a>
+      <a class="btn sec" href="mailto:gnain@mtu.edu">Email me</a>
+      <a class="btn sec" href="https://github.com/naingeet">Code on GitHub</a>
+    </div>
+    <p style="margin-top:14px;font-size:14px">gnain@mtu.edu · linkedin.com/in/geeta-nain · github.com/naingeet</p>
+  </div>
+</section>
+</main>
+
+<footer><div class="wrap"><span>© 2026 Geeta Nain</span><span>Houghton, Michigan · Hurricane hazard science</span></div></footer>
+
+<script>
+{
+  const NS='http://www.w3.org/2000/svg';
+  // Hero storm: spiral rain bands seen from above
+  const st=document.getElementById('storm');
+  let seed=7;const rnd=()=>(seed=seed*16807%2147483647)/2147483647;
+  const cx=1180,cy=360;
+  let g='<defs><radialGradient id="glow" cx="'+cx+'" cy="'+cy+'" r="700" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#1D4E73"/><stop offset="1" stop-color="#0E2A47"/></radialGradient></defs>';
+  g+='<rect width="1600" height="900" fill="url(#glow)"/>';
+  // coastline hint
+  g+='<path d="M0 760 C180 720 300 790 460 750 C600 715 700 800 860 780 L860 900 L0 900Z" fill="#0B2240" opacity=".9"/>';
+  g+='<g class="spin" style="transform-origin:'+cx+'px '+cy+'px">';
+  const arms=[["#3FA7C9",.55],["#4FC1C6",.4],["#9CCFE0",.3],["#3FA7C9",.35],["#E9EEF2",.18]];
+  arms.forEach((a,i)=>{
+    const th0=i*2*Math.PI/arms.length;let d='';
+    for(let t=0;t<=5.2;t+=.06){const r=46*Math.exp(.33*t);const th=th0+t;d+=(t?'L':'M')+(cx+r*Math.cos(th)).toFixed(1)+' '+(cy+r*Math.sin(th)*.92).toFixed(1)}
+    g+='<path d="'+d+'" fill="none" stroke="'+a[0]+'" stroke-opacity="'+a[1]+'" stroke-width="'+(26-i*3)+'" stroke-linecap="round"/>';
+  });
+  for(let k=0;k<140;k++){const t=rnd()*5,th=rnd()*6.283,r=60*Math.exp(.33*t)+rnd()*40;g+='<circle cx="'+(cx+r*Math.cos(th)).toFixed(1)+'" cy="'+(cy+r*Math.sin(th)*.92).toFixed(1)+'" r="'+(1+rnd()*3).toFixed(1)+'" fill="#CFE3EA" opacity="'+(.15+rnd()*.35).toFixed(2)+'"/>'}
+  g+='</g>';
+  // eyewall and eye
+  g+='<circle cx="'+cx+'" cy="'+cy+'" r="58" fill="none" stroke="#E9EEF2" stroke-opacity=".55" stroke-width="10"/>';
+  g+='<circle cx="'+cx+'" cy="'+cy+'" r="40" fill="#0B2240"/>';
+  g+='<circle cx="'+(cx+58)+'" cy="'+cy+'" r="7" fill="#E8893A"/>';
+  // shade text side
+  g+='<defs><linearGradient id="fade" x1="0" x2="1"><stop offset="0" stop-color="#0E2A47" stop-opacity=".92"/><stop offset=".55" stop-color="#0E2A47" stop-opacity=".2"/><stop offset="1" stop-color="#0E2A47" stop-opacity="0"/></linearGradient></defs><rect width="1600" height="900" fill="url(#fade)"/>';
+  st.innerHTML=g;
+
+  // Wind profile figure
+  const s=document.getElementById('profsvg');
+  const prof=(r,Rm,B)=>{const x=Math.pow(Rm/r,B);return Math.sqrt(x*Math.exp(1-x))};
+  const draw=()=>{
+    const W=s.clientWidth,H=s.clientHeight;if(!W||!H)return;
+    const m={l:52,r:20,t:28,b:48},iw=W-m.l-m.r,ih=H-m.t-m.b,R=200;
+    const X=r=>m.l+r/R*iw,Y=v=>m.t+ih-v*ih/1.08;
+    const obs=[],par=[];
+    for(let r=2;r<=R;r+=2){obs.push([r,prof(r,22,1.9)]);par.push([r,.9*prof(r,34,1.25)])}
+    const line=a=>a.map((p,i)=>(i?'L':'M')+X(p[0]).toFixed(1)+' '+Y(p[1]).toFixed(1)).join('');
+    const area=line(obs)+par.slice().reverse().map(p=>'L'+X(p[0]).toFixed(1)+' '+Y(p[1]).toFixed(1)).join('')+'Z';
+    let o='';
+    const ticks=W<520?[0,100,200]:[0,50,100,150,200];
+    ticks.forEach(t=>{o+='<line x1="'+X(t)+'" x2="'+X(t)+'" y1="'+m.t+'" y2="'+(m.t+ih)+'" stroke="var(--line)"/><text x="'+X(t)+'" y="'+(H-26)+'" text-anchor="middle">'+t+'</text>'});
+    o+='<line x1="'+m.l+'" x2="'+(W-m.r)+'" y1="'+(m.t+ih)+'" y2="'+(m.t+ih)+'" stroke="var(--mute)"/>';
+    o+='<text x="'+(m.l+iw/2)+'" y="'+(H-6)+'" text-anchor="middle">Distance from storm centre (km)</text>';
+    o+='<text transform="translate(16 '+(m.t+ih/2)+') rotate(-90)" text-anchor="middle">Wind speed</text>';
+    o+='<path d="'+area+'" fill="#E8893A" fill-opacity=".18"/>';
+    o+='<path d="'+line(par)+'" fill="none" stroke="var(--surge)" stroke-width="3" stroke-dasharray="7 6"/>';
+    o+='<path d="'+line(obs)+'" fill="none" stroke="var(--teal)" stroke-width="3.5"/>';
+    o+='<circle cx="'+X(22)+'" cy="'+Y(1)+'" r="6" fill="#E8893A"/>';
+    o+='<text x="'+(X(22)+12)+'" y="'+(Y(1)-6)+'" style="fill:var(--ink);font-weight:600">Observed peak</text>';
+    const pr=Math.min(150,R*.7);
+    o+='<text x="'+X(pr)+'" y="'+(Y(prof(pr,22,1.9))+24)+'" text-anchor="middle" style="fill:var(--teal);font-weight:600">Observed (radar, SAR)</text>';
+    o+='<text x="'+X(pr)+'" y="'+(Y(.9*prof(pr,34,1.25))-12)+'" text-anchor="middle" style="fill:var(--surge);font-weight:600">Parametric model</text>';
+    s.innerHTML=o;
+  };
+  const ro=new ResizeObserver(draw);ro.observe(s);draw();
+}
+</script>
+</body>
+</html>
