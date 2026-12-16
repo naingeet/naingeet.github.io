@@ -120,6 +120,7 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:10px 24px;justify-content:space-bet
     </a>
     <ul>
       <li><a href="#research">Research</a></li>
+      <li><a href="#agenda">Agenda</a></li>
       <li><a href="#teaching">Teaching</a></li>
       <li><a href="#publications">Publications</a></li>
       <li><a href="#path">Experience</a></li>
@@ -133,7 +134,7 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:10px 24px;justify-content:space-bet
   <svg class="storm" id="storm" viewBox="0 0 1600 900" preserveAspectRatio="xMidYMid slice" aria-hidden="true"></svg>
   <div class="txt">
     <h1>Dr. Geeta Nain</h1>
-    <p class="role">Atmospheric scientist and educator working on tropical-cyclone dynamics, AI and physics-guided forecasting of extreme wind, and storm-surge hazard.</p>
+    <p class="role">Atmospheric scientist and educator working on boundary-layer and coupled air–sea processes in extreme winds, physics-guided AI, and forecasting of high-impact weather and its hazards.</p>
     <p class="tag">Physics-guided AI for forecasting extreme weather.</p>
     <div class="btns">
       <a class="btn pri" href="#research">See the research</a>
@@ -152,7 +153,7 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:10px 24px;justify-content:space-bet
 <section class="band" id="research">
   <div class="wrap">
     <h2>Forecasts and hazard models get storm structure wrong. My work traces where, and fixes it.</h2>
-    <p class="lead" style="margin-top:14px">Forecasters, coastal planners and engineers rely on simplified wind fields. I connect synoptic and mesoscale storm physics to those models, use physics-guided AI to correct them, and follow the errors all the way to storm-surge risk.</p>
+    <p class="lead" style="margin-top:14px">Forecasters, coastal planners and engineers rely on simplified wind fields and on models whose boundary layer is parameterized. I connect synoptic, mesoscale and boundary-layer physics to those models, fuse radar, satellite and simulation data with physics-guided AI to correct them, and follow the errors all the way to hazard and risk.</p>
     <div class="rgrid">
       <div>
         <div class="fig" id="prof" role="img" aria-label="Illustration of a hurricane radial wind profile: a parametric curve peaks further out and lower than an observed profile, and the shaded gap between them is the bias that carries into storm-surge estimates."><svg id="profsvg"></svg></div>
@@ -179,29 +180,38 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:10px 24px;justify-content:space-bet
   </div>
 </section>
 
-<section class="band" id="teaching" style="background:var(--tint)">
+<section class="band" id="agenda" style="background:var(--tint)">
+  <div class="wrap">
+    <h2>Where the research goes next</h2>
+    <p class="lead" style="margin-top:14px">Three connected directions, one method: keep physics as the baseline, learn only what it misses, and test every correction on storms and events the model has never seen.</p>
+    <div class="kit">
+      <div><b>Boundary-layer and coupled processes with physics-informed AI</b><span>Learning surface exchange and near-surface wind corrections from my coupled WRF–FVCOM–SWAN experiments, where ocean cooling, wave roughness and sea spray are switched on one at a time. Fusing airborne Doppler radar, satellite SAR and in situ data with high-resolution simulations, and building hybrid, interpretable models whose outputs stay physically consistent.</span></div>
+      <div><b>Trustworthy AI forecasts of high-impact weather</b><span>Testing whether AI weather models are right for the right reasons: diagnosing moisture transport, lifting and stability in atmospheric rivers and extreme rainfall, boundary-layer winds in downslope and fire-weather events, and tropical-cyclone structure, then correcting regime-dependent errors.</span></div>
+      <div><b>From forecast error to hazard</b><span>Following errors into the decisions they affect: storm surge with ADCIRC, flooding with Argonne and EyeClimate (AI rainfall forecasts, IMERG and flood models), and wind risk built on my catastrophe-modeling work at Moody's RMS.</span></div>
+      <div><b>Students at every level</b><span>Undergraduates build event datasets and verification notebooks; graduate students design sensitivity experiments, develop physics-guided corrections and lead papers.</span></div>
+    </div>
+  </div>
+</section>
+
+<section class="band" id="teaching">
   <div class="wrap">
     <h2>Teaching weather the way it is forecast and used</h2>
     <p class="lead" style="margin-top:14px">I want students to learn meteorology from real storms, real forecasting tools and real decisions, the way I learned it in industry and research.</p>
     <div class="kit">
       <div><b>Synoptic meteorology</b><span>Weather-map analysis, steering flow and midlatitude and tropical systems, taught through case studies such as Hurricanes Henri and Delta.</span></div>
       <div><b>Forecasting and forecast lab</b><span>Ensemble and probabilistic forecasting, verification with METplus, and coaching teams for a national forecasting contest.</span></div>
-      <div><b>Dynamic and mesoscale meteorology</b><span>Balanced flow, vorticity and angular momentum, boundary layers, tropical cyclones and severe winds, with hands-on WRF runs.</span></div>
-      <div><b>AI for weather and climate</b><span>A new course on machine-learning weather models, physics-guided learning and interpretable AI, built on open Python notebooks.</span></div>
+      <div><b>Dynamic and mesoscale meteorology</b><span>Balanced flow, vorticity and angular momentum, tropical cyclones and severe winds, with hands-on WRF runs.</span></div>
+      <div><b>Boundary-layer meteorology</b><span>Surface-layer similarity, turbulent fluxes, stability and air–sea exchange, taught with flux and profile observations and with the coupled-model experiments from my research.</span></div>
+      <div><b>Physics-informed ML for weather and climate</b><span>Machine-learning weather models, physics-guided and hybrid learning, and interpretable AI (SHAP), with storm-held-out testing and open Python notebooks.</span></div>
+      <div><b>Environmental data science</b><span>Working with NetCDF, reanalysis, radar and satellite data in Python: reproducible pipelines, verification and responsible use of AI on HPC.</span></div>
       <div><b>Fire weather with WRF-SFIRE (hands-on)</b><span>Diablo wind cases with station data and soundings, then coupled fire–atmosphere runs in WRF-SFIRE, designed the way I built coupled WRF–FVCOM–SWAN experiments: one feedback at a time.</span></div>
       <div><b>Climate risk with industry partners (hands-on)</b><span>From hazard to risk, drawing on Moody's RMS and the Argonne–AT&amp;T resilience project: event sets, parametric winds and return-period maps, with questions posed by utility and insurance partners.</span></div>
       <div><b>AI modeling (hands-on)</b><span>Run and verify a pretrained AI weather model, then train a physics-guided correction and test its physical consistency.</span></div>
     </div>
-    <h3 style="margin-top:40px">Research directions with students</h3>
-    <div class="kit">
-      <div><b>How good are AI weather models at storms?</b><span>Verifying AI forecast models against radar, satellite and best-track data for tropical-cyclone track, structure and peak winds.</span></div>
-      <div><b>Physics-guided correction of extreme winds</b><span>Extending my two-stage framework to correct near-surface winds in AI and numerical forecasts, including West Coast wind and fire-weather events.</span></div>
-      <div><b>Open tools for learning</b><span>Student-built, reproducible forecast-verification pipelines that become course material and conference posters.</span></div>
-    </div>
   </div>
 </section>
 
-<section class="band pubs" id="publications">
+<section class="band pubs" id="publications" style="background:var(--tint)">
   <div class="wrap">
     <h2>Selected work</h2>
     <ul class="plist">
@@ -230,20 +240,32 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:10px 24px;justify-content:space-bet
   </div>
 </section>
 
-<section class="band" id="path" style="background:var(--tint)">
+<section class="band" id="path">
   <div class="wrap">
     <h2>From industry models to the physics behind them</h2>
     <div class="path">
       <div class="stop"><span class="yr">2014–2018</span><h3>Moody's RMS</h3><p>Senior Modeling Analyst. Hazard components for North Atlantic hurricane and Asia-Pacific typhoon models; wind fields for 10,000-year event sets; MIKE 21 surge.</p></div>
       <div class="stop"><span class="yr">2018–2022</span><h3>Purdue University</h3><p>Research Assistant. Statistical track models; probabilistic forecasts with NCAR RAL; mid-century U.S. surge risk with Argonne and industry.</p></div>
       <div class="stop"><span class="yr">2022–2026</span><h3>Michigan Tech and Argonne</h3><p>Predoctoral research appointee. Parametric wind evaluation, coupled WRF–FVCOM–SWAN modeling, TempestExtremes tracking, 13-run Hurricane Maria WRF study and physics-guided ML.</p></div>
-      <div class="stop now"><span class="yr">2026–</span><h3>Naval Postgraduate School</h3><p>ORISE postdoc. SAR retrievals of surface winds in convective cold pools, physics-informed ML for hurricane winds, diffusion models on ALCF Aurora; mentoring master's students.</p></div>
+      <div class="stop now"><span class="yr">2026–</span><h3>Naval Postgraduate School</h3><p>ORISE postdoc. SAR retrievals of surface winds in convective cold pools, physics-informed ML for hurricane winds, diffusion models on ALCF Aurora.</p></div>
     </div>
     <div class="kit">
       <div><b>Modeling</b><span>WRF, ADCIRC, FVCOM, SWAN, MIKE 21, CLIMADA, parametric wind and stochastic track models</span></div>
       <div><b>Machine learning</b><span>XGBoost, neural networks, PyTorch, TensorFlow, SHAP</span></div>
       <div><b>Data and HPC</b><span>Python, C++, Fortran, R, MATLAB, NetCDF, SLURM, MPI, ALCF Polaris and Aurora</span></div>
       <div><b>Geospatial and risk</b><span>TempestExtremes, TECA, METplus, ArcGIS, QGIS, RiskLink, return-period mapping</span></div>
+    </div>
+  </div>
+</section>
+
+<section class="band" id="partners" style="background:var(--tint)">
+  <div class="wrap">
+    <h2>Collaborations across labs, agencies and industry</h2>
+    <div class="kit">
+      <div><b>Argonne National Laboratory</b><span>Graduate Research Fellow 2022–2026: coupled modeling and ML on ALCF Polaris and Aurora; AT&amp;T climate-resilience surge projections.</span></div>
+      <div><b>Naval Postgraduate School</b><span>ORISE postdoc, Department of Meteorology: SAR winds in convective cold pools and marine boundary-layer processes.</span></div>
+      <div><b>NSF NCAR</b><span>Hurricane Risk Calculator with the Research Applications Laboratory, 2022–2025: probabilistic wind, surge and rainfall forecasts.</span></div>
+      <div><b>Industry</b><span>Moody's RMS catastrophe models (2014–2018) and EyeClimate, a California AI-weather startup, on AI rainfall forecasts and flooding.</span></div>
     </div>
   </div>
 </section>
@@ -255,7 +277,7 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:10px 24px;justify-content:space-bet
       <div>
         <p>I'm an atmospheric scientist who studies how hurricanes are represented in the models that drive coastal risk decisions. My path into research began in industry: as a Senior Modeling Analyst at Moody's RMS, I developed and calibrated hazard components for operational hurricane and typhoon catastrophe models.</p>
         <p>That work raised the questions behind my PhD at Michigan Technological University, in collaboration with Argonne National Laboratory. My dissertation, <em>Advancing Hurricane Wind Modeling: Parametric Evaluation, Ocean–Wave Interactions, and Machine Learning–Based Bias Correction</em>, follows wind-structure errors from radar and satellite observations through coupled physics to storm-surge risk.</p>
-        <p>Today I am an ORISE postdoctoral researcher at the Naval Postgraduate School in Monterey, where I work on satellite wind retrievals and physics-informed machine learning and mentor graduate students.</p>
+        <p>Today I am an ORISE postdoctoral researcher at the Naval Postgraduate School in Monterey, where I work on satellite wind retrievals and physics-informed machine learning.</p>
         <p>I care about research that people can use. As a Distinguished Toastmaster and Professional Development Chair of Michigan Tech's Graduate Student Government, I led programs on research communication and careers, and with Women in Engineering and Women in Physics I organized coding sessions and resilience initiatives.</p>
       </div>
       <ul class="edu">
@@ -271,7 +293,7 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:10px 24px;justify-content:space-bet
 <section class="band contact" id="contact">
   <div class="wrap">
     <h2>Let's work together</h2>
-    <p style="margin-top:14px">I'm seeking faculty roles in meteorology and climate science, and welcome research collaborations on AI forecasting, tropical cyclones and extreme-wind hazards.</p>
+    <p style="margin-top:14px">I'm seeking faculty roles in atmospheric science, and welcome research collaborations on physics-informed AI, boundary-layer and coupled processes, AI forecasting and extreme-weather hazards.</p>
     <div class="btns">
       <a class="btn pri" href="https://www.linkedin.com/in/geeta-nain">Connect on LinkedIn</a>
       <a class="btn sec" href="mailto:gnain@mtu.edu">Email me</a>
