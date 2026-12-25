@@ -440,9 +440,11 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:10px 24px;justify-content:space-bet
   for(let k=0;k<140;k++){const t=rnd()*5,th=rnd()*6.283,r=60*Math.exp(.33*t)+rnd()*40;g+='<circle cx="'+(cx+r*Math.cos(th)).toFixed(1)+'" cy="'+(cy+r*Math.sin(th)*.92).toFixed(1)+'" r="'+(1+rnd()*3).toFixed(1)+'" fill="#CFE3EA" opacity="'+(.15+rnd()*.35).toFixed(2)+'"/>'}
   g+='</g>';
   // eyewall and eye
-  g+='<circle cx="'+cx+'" cy="'+cy+'" r="58" fill="none" stroke="#E9EEF2" stroke-opacity=".55" stroke-width="10"/>';
-  g+='<circle cx="'+cx+'" cy="'+cy+'" r="40" fill="#0B2240"/>';
-  g+='<circle cx="'+(cx+58)+'" cy="'+cy+'" r="7" fill="#E8893A"/>';
+  g+='<circle cx="'+cx+'" cy="'+cy+'" r="96" fill="none" stroke="#E9EEF2" stroke-opacity=".55" stroke-width="12"/>';
+  g+='<circle cx="'+cx+'" cy="'+cy+'" r="88" fill="#0B2240"/>';
+  g+='<defs><clipPath id="eyeclip"><circle cx="'+cx+'" cy="'+cy+'" r="84"/></clipPath></defs>';
+  g+='<image href="photos/hero-eye.jpg" x="'+(cx-84)+'" y="'+(cy-84)+'" width="168" height="168" preserveAspectRatio="xMidYMid slice" clip-path="url(#eyeclip)"><title>Dr. Geeta Nain</title></image>';
+  g+='<circle cx="'+(cx+96)+'" cy="'+cy+'" r="9" fill="#E8893A"/>';
   // shade text side
   g+='<defs><linearGradient id="fade" x1="0" x2="1"><stop offset="0" stop-color="#0E2A47" stop-opacity=".92"/><stop offset=".55" stop-color="#0E2A47" stop-opacity=".2"/><stop offset="1" stop-color="#0E2A47" stop-opacity="0"/></linearGradient></defs><rect width="1600" height="900" fill="url(#fade)"/>';
   st.innerHTML=g;
