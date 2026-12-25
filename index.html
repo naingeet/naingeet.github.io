@@ -104,6 +104,11 @@ nav ul a:hover{color:#fff}
 .org ul{margin:0;padding-left:18px;display:grid;gap:8px}
 .org li{color:var(--mute);font-size:15px}
 .org li b{color:var(--ink);font-weight:600}
+.skgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(20em,1fr));gap:16px;margin-top:28px}
+.sk{padding:20px 22px;background:var(--card);border:1px solid var(--line);border-radius:14px}
+.sk h3{font-size:19px;margin-bottom:12px}
+.tags{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:8px}
+.tags li{font-size:14px;padding:4px 11px;border-radius:999px;background:color-mix(in srgb,var(--surge) 12%,transparent);color:var(--ink)}
 /* path */
 .path{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));margin-top:34px;position:relative}
 .path::before{content:"";position:absolute;left:0;right:0;top:15px;height:3px;background:linear-gradient(90deg,var(--surge),var(--teal))}
@@ -153,6 +158,7 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:10px 24px;justify-content:space-bet
       <li><a href="#teaching">Teaching</a></li>
       <li><a href="#publications">Publications</a></li>
       <li><a href="#path">Experience</a></li>
+      <li><a href="#skills">Skills</a></li>
       <li><a href="#about">About</a></li>
       <li><a href="#contact">Contact</a></li>
     </ul>
@@ -309,16 +315,24 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:10px 24px;justify-content:space-bet
       <div class="stop"><span class="yr">2022–2026</span><h3>Michigan Tech and Argonne</h3><p>Predoctoral research appointee. Parametric wind evaluation, coupled WRF–FVCOM–SWAN modeling, TempestExtremes tracking, 13-run Hurricane Maria WRF study and physics-guided ML.</p></div>
       <div class="stop now"><span class="yr">2026–</span><h3>Naval Postgraduate School</h3><p>ORISE postdoc. SAR retrievals of surface winds in convective cold pools, physics-informed ML for hurricane winds, diffusion models on ALCF Aurora.</p></div>
     </div>
-    <div class="kit">
-      <div><b>Modeling</b><span>WRF, ADCIRC, FVCOM, SWAN, MIKE 21, CLIMADA, parametric wind and stochastic track models</span></div>
-      <div><b>Machine learning</b><span>XGBoost, neural networks, PyTorch, TensorFlow, SHAP</span></div>
-      <div><b>Data and HPC</b><span>Python, C++, Fortran, R, MATLAB, NetCDF, SLURM, MPI, NREL Kestrel, ALCF Polaris and Aurora</span></div>
-      <div><b>Geospatial and risk</b><span>TempestExtremes, TECA, METplus, ArcGIS, QGIS, RiskLink, return-period mapping</span></div>
+  </div>
+</section>
+
+<section class="band" id="skills" style="background:var(--tint)">
+  <div class="wrap">
+    <h2>Technical skills</h2>
+    <div class="skgrid">
+      <div class="sk"><h3>Numerical modeling</h3><ul class="tags"><li>WRF</li><li>WRF–FVCOM–SWAN</li><li>ADCIRC</li><li>FVCOM</li><li>SWAN</li><li>MIKE 21</li><li>CLIMADA</li><li>Parametric wind models</li><li>Stochastic track models</li></ul></div>
+      <div class="sk"><h3>Machine learning and AI</h3><ul class="tags"><li>PyTorch</li><li>TensorFlow</li><li>XGBoost</li><li>Neural networks</li><li>Hybrid physics–ML</li><li>Diffusion models</li><li>SHAP</li><li>Storm-held-out validation</li></ul></div>
+      <div class="sk"><h3>Observations and data</h3><ul class="tags"><li>Airborne Tail Doppler Radar</li><li>Satellite SAR</li><li>ERA5</li><li>IMERG</li><li>NOAA tide gauges</li><li>NetCDF</li><li>HDF5</li></ul></div>
+      <div class="sk"><h3>Programming</h3><ul class="tags"><li>Python (xarray, pandas, NumPy, Cartopy)</li><li>C++</li><li>Fortran</li><li>R</li><li>MATLAB</li><li>Bash</li><li>SQL</li><li>Git</li></ul></div>
+      <div class="sk"><h3>High-performance computing</h3><ul class="tags"><li>NREL Kestrel</li><li>ALCF Polaris</li><li>ALCF Aurora</li><li>MPI</li><li>SLURM</li><li>Ensemble workflows</li></ul></div>
+      <div class="sk"><h3>Forecasting, verification and risk</h3><ul class="tags"><li>METplus</li><li>AWIPS</li><li>GEMPAK</li><li>TempestExtremes</li><li>TECA</li><li>RiskLink</li><li>ArcGIS</li><li>QGIS</li><li>Return-period mapping</li></ul></div>
     </div>
   </div>
 </section>
 
-<section class="band" id="partners" style="background:var(--tint)">
+<section class="band" id="partners">
   <div class="wrap">
     <h2>Interdisciplinary research across national labs, industry and academia</h2>
     <p class="lead" style="margin-top:14px">The same question has followed me through each setting: where do models of extreme weather go wrong, and does it matter for the people who use them?</p>
@@ -366,7 +380,7 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:10px 24px;justify-content:space-bet
   </div>
 </section>
 
-<section class="band" id="about">
+<section class="band" id="about" style="background:var(--tint)">
   <div class="wrap">
     <h2>About</h2>
     <div class="about">
