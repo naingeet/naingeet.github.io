@@ -82,7 +82,7 @@ nav ul a:hover{color:#fff}
 .plist .chip{white-space:normal;text-align:center;max-width:16em;justify-self:start}
 .talks{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.4fr);gap:clamp(20px,3vw,40px);margin-top:24px;align-items:start}
 .photo{margin:0}
-.photo .ph,.photo img{display:block;width:100%;aspect-ratio:4/3;border-radius:14px;object-fit:cover}
+.photo .ph,.photo img{display:block;width:100%;max-width:440px;height:auto;aspect-ratio:639/720;border-radius:14px;object-fit:cover}
 .photo .ph{display:grid;place-items:center;border:2px dashed var(--line);background:repeating-linear-gradient(135deg,color-mix(in srgb,var(--surge) 8%,transparent) 0 14px,transparent 14px 28px);color:var(--mute);font-size:15px}
 .photo figcaption{color:var(--mute);font-size:14px;margin-top:10px}
 .tl{list-style:none;margin:0;padding:0;display:grid;gap:0}
@@ -276,14 +276,14 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:10px 24px;justify-content:space-bet
     <h3 class="subhead">Talks and conference presentations</h3>
     <div class="talks">
       <figure class="photo" id="talk-photo">
-        <!-- Photo goes here: replace this div with <img src="photos/ams2026-poster.jpg" alt="..."> -->
-        <div class="ph" aria-hidden="true"><span>Photo coming soon</span></div>
-        <figcaption>First-place student poster, 37th AMS Conference on Hurricanes and Tropical Meteorology, 2026.</figcaption>
+        <img src="photos/nawea2025.jpg" width="639" height="720" alt="Geeta Nain beside the NAWEA/WindTech 2025 welcome banner at the University of Texas at Dallas" loading="lazy">
+        <figcaption>NAWEA/WindTech 2025, Dallas, Texas, where I presented multi-storm results on ocean and wave feedbacks on hurricane winds.</figcaption>
       </figure>
       <ol class="tl">
         <li><span class="yr">2026</span><div><b>AGU Fall Meeting</b><span>Physics-guided multimodal learning of tropical-cyclone wind structure from airborne radar and satellite observations (poster NH43C-2483).</span></div></li>
         <li><span class="yr">2026</span><div><b>37th AMS Conference on Hurricanes and Tropical Meteorology</b><span>Coupled ocean–wave–atmosphere feedbacks shaping the wind structure of Hurricane Delta (2020), first-place student poster. Leveraging synthetic aperture radar and machine learning to refine tropical-cyclone surface winds (oral).</span></div></li>
-        <li><span class="yr">2025</span><div><b>105th AMS Annual Meeting · NAWEA/WindTech</b><span>Large-scale control of extreme tropical-cyclone seasons. Ocean and wave-induced feedback on hurricane wind structure (oral).</span></div></li>
+        <li><span class="yr">2025</span><div><b>NAWEA/WindTech 2025, Dallas (pictured)</b><span>Ocean and wave-induced feedback on hurricane wind structure: multi-storm insights on wind hazards (oral).</span></div></li>
+        <li><span class="yr">2025</span><div><b>105th AMS Annual Meeting</b><span>Large-scale control of extreme tropical-cyclone seasons in the North Atlantic (poster).</span></div></li>
         <li><span class="yr">2024</span><div><b>AGU · AMS · Hurricane Risk symposium</b><span>Parametric wind forcing and modeled storm surge (oral). Extreme winds at turbine hub height. Dynamic steering-flow track uncertainty (AMS AOFD). Parametric and ML approaches for offshore hurricane winds.</span></div></li>
         <li><span class="yr">2022–23</span><div><b>AGU · AMS</b><span>Physical consistency of synthetic tracks. Role of background flow in hurricane surge risk (AGU oral). Sensitivity of verification metrics to sharpness and correlation (AMS oral).</span></div></li>
       </ol>
