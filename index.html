@@ -92,6 +92,18 @@ nav ul a:hover{color:#fff}
 .tl b{display:block;margin-bottom:4px}
 .tl span:not(.yr){color:var(--mute);font-size:15px}
 @media(max-width:900px){.talks{grid-template-columns:minmax(0,1fr)}}
+.tabs{display:flex;flex-wrap:wrap;gap:8px;margin-top:28px;border-bottom:1px solid var(--line)}
+.tabs button{font:600 15px Inter,system-ui,sans-serif;color:var(--mute);background:none;border:0;border-bottom:3px solid transparent;padding:10px 14px;cursor:pointer;margin-bottom:-1px}
+.tabs button[aria-selected=true]{color:var(--ink);border-bottom-color:var(--amber)}
+.pan{display:grid;grid-template-columns:repeat(auto-fit,minmax(22em,1fr));gap:16px;margin-top:22px}
+.pan[hidden]{display:none}
+.org{padding:20px 22px;background:var(--card);border:1px solid var(--line);border-radius:14px}
+.org header{display:flex;flex-wrap:wrap;justify-content:space-between;gap:4px 14px;align-items:baseline;margin-bottom:10px}
+.org h3{font-size:20px}
+.org .yr{font-family:"IBM Plex Mono",monospace;font-size:13px;color:var(--teal)}
+.org ul{margin:0;padding-left:18px;display:grid;gap:8px}
+.org li{color:var(--mute);font-size:15px}
+.org li b{color:var(--ink);font-weight:600}
 /* path */
 .path{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));margin-top:34px;position:relative}
 .path::before{content:"";position:absolute;left:0;right:0;top:15px;height:3px;background:linear-gradient(90deg,var(--surge),var(--teal))}
@@ -307,12 +319,48 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:10px 24px;justify-content:space-bet
 
 <section class="band" id="partners" style="background:var(--tint)">
   <div class="wrap">
-    <h2>Collaborations across labs, agencies and industry</h2>
-    <div class="kit">
-      <div><b>Argonne National Laboratory</b><span>Graduate Research Fellow 2022–2026: coupled modeling on NREL Kestrel and ML on ALCF Aurora; AT&amp;T climate-resilience surge projections.</span></div>
-      <div><b>Naval Postgraduate School</b><span>ORISE postdoc, Department of Meteorology: SAR winds in convective cold pools and marine boundary-layer processes.</span></div>
-      <div><b>NSF NCAR</b><span>Hurricane Risk Calculator with the Research Applications Laboratory, 2022–2025: probabilistic wind, surge and rainfall forecasts.</span></div>
-      <div><b>Industry</b><span>Moody's RMS catastrophe models (2014–2018) and EyeClimate, a California AI-weather startup, on AI rainfall forecasts and flooding.</span></div>
+    <h2>Interdisciplinary research across national labs, industry and academia</h2>
+    <p class="lead" style="margin-top:14px">The same question has followed me through each setting: where do models of extreme weather go wrong, and does it matter for the people who use them?</p>
+    <div class="tabs" role="tablist" aria-label="Research experience by sector">
+      <button role="tab" id="tab-labs" aria-controls="pan-labs" aria-selected="true">National labs and agencies</button>
+      <button role="tab" id="tab-ind" aria-controls="pan-ind" aria-selected="false" tabindex="-1">Industry</button>
+      <button role="tab" id="tab-aca" aria-controls="pan-aca" aria-selected="false" tabindex="-1">Academia</button>
+    </div>
+    <div class="pan" role="tabpanel" id="pan-labs" aria-labelledby="tab-labs">
+      <article class="org"><header><h3>Argonne National Laboratory</h3><span class="yr">2022–2026 · Graduate Research Fellow</span></header>
+        <ul>
+          <li><b>Coupled air–sea hurricane modeling:</b> WRF–FVCOM–SWAN experiments on NREL's Kestrel supercomputer, adding ocean, waves and sea spray one coupling at a time.</li>
+          <li><b>Wind structure to storm surge:</b> errors in four parametric wind models traced into ADCIRC surge across 35 North Atlantic hurricanes.</li>
+          <li><b>Physics-guided ML:</b> two-stage correction of hurricane winds with airborne Doppler radar and satellite SAR.</li>
+          <li><b>Extreme seasons and terrain:</b> TempestExtremes tracking of the 2005 and 2020 seasons in downscaled WRF, and 13 WRF experiments of Hurricane Maria over Puerto Rico.</li>
+          <li><b>Offshore wind:</b> hurricane extremes at turbine hub height, and the coupled Hurricane Henri study in <i>Wind Energy Science</i>.</li>
+        </ul></article>
+      <article class="org"><header><h3>NSF NCAR, Research Applications Laboratory</h3><span class="yr">2022–2025 · Collaborator</span></header>
+        <ul><li><b>Hurricane Risk Calculator:</b> evaluating probabilistic wind, surge and rainfall hazard forecasts for a public risk app.</li></ul></article>
+    </div>
+    <div class="pan" role="tabpanel" id="pan-ind" aria-labelledby="tab-ind">
+      <article class="org"><header><h3>Moody's RMS</h3><span class="yr">2014–2018 · Senior Modeling Analyst</span></header>
+        <ul>
+          <li><b>Catastrophe models:</b> hazard components for North Atlantic hurricane and Asia-Pacific typhoon models.</li>
+          <li><b>Event sets and surge:</b> parametric wind fields for 10,000-year stochastic event sets, MIKE 21 surge and return-period inundation maps.</li>
+        </ul></article>
+      <article class="org"><header><h3>AT&amp;T climate-resilience project, with Argonne</h3><span class="yr">Purdue and Argonne</span></header>
+        <ul><li><b>Mid-century surge:</b> synthetic hurricanes with downscaled winds driving ADCIRC along the U.S. coast, paired with WRF-Hydro inland flood projections.</li></ul></article>
+      <article class="org"><header><h3>EyeClimate</h3><span class="yr">Current · California AI-weather startup, with Argonne</span></header>
+        <ul><li><b>AI rainfall to flooding:</b> linking AI rainfall forecasts, satellite precipitation (IMERG) and flood models to test how rainfall errors change predicted floods.</li></ul></article>
+    </div>
+    <div class="pan" role="tabpanel" id="pan-aca" aria-labelledby="tab-aca">
+      <article class="org"><header><h3>Naval Postgraduate School</h3><span class="yr">2026– · ORISE Postdoctoral Researcher</span></header>
+        <ul>
+          <li><b>Marine boundary layer:</b> SAR retrievals of sea state and surface winds in convective cold pools.</li>
+          <li><b>Generative AI:</b> encoder-based satellite representations with diffusion learning on ALCF Aurora.</li>
+          <li><b>Mentoring:</b> two graduate students on master's thesis projects.</li>
+        </ul></article>
+      <article class="org"><header><h3>Michigan Technological University</h3><span class="yr">2022–2026 · Ph.D., Atmospheric Science</span></header>
+        <ul><li><b>Dissertation:</b> <i>Advancing Hurricane Wind Modeling: Parametric Evaluation, Ocean–Wave Interactions, and Machine Learning–Based Bias Correction</i>, with Argonne.</li></ul></article>
+      <article class="org"><header><h3>Purdue University</h3><span class="yr">2018–2022 · Research and Teaching Assistant</span></header>
+        <ul><li><b>Track forecasting:</b> tropical-cyclone track models driven by synoptic steering flow, with ensembles for track uncertainty.</li>
+          <li><b>Teaching:</b> three years assisting synoptic weather laboratory, atmospheric observation, thunderstorms and tornadoes, and climate science courses.</li></ul></article>
     </div>
   </div>
 </section>
@@ -409,6 +457,14 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:10px 24px;justify-content:space-bet
     s.innerHTML=o;
   };
   const ro=new ResizeObserver(draw);ro.observe(s);draw();
+}
+</script>
+<script>
+{
+  const tabs=[...document.querySelectorAll('.tabs [role=tab]')];
+  const show=t=>{tabs.forEach(b=>{const on=b===t;b.setAttribute('aria-selected',on);b.tabIndex=on?0:-1;document.getElementById(b.getAttribute('aria-controls')).hidden=!on;});};
+  tabs.forEach((b,i)=>{b.addEventListener('click',()=>show(b));b.addEventListener('keydown',e=>{const d=e.key==='ArrowRight'?1:e.key==='ArrowLeft'?-1:0;if(d){const n=tabs[(i+d+tabs.length)%tabs.length];n.focus();show(n);}});});
+  if(tabs.length)show(tabs[0]);
 }
 </script>
 </body>
