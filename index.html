@@ -76,6 +76,22 @@ nav ul a:hover{color:#fff}
 .honor.top{border-left-color:var(--amber)}
 .honor b{display:block;margin-bottom:4px}
 .honor span{color:var(--mute);font-size:15px}
+.subhead{margin-top:44px;font-size:24px}
+.pgroup{margin-top:18px}
+.glabel{font-family:"IBM Plex Mono",monospace;font-size:13px;letter-spacing:.06em;text-transform:uppercase;color:var(--mute);margin:0 0 -14px}
+.plist .chip{white-space:normal;text-align:center;max-width:16em;justify-self:start}
+.talks{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.4fr);gap:clamp(20px,3vw,40px);margin-top:24px;align-items:start}
+.photo{margin:0}
+.photo .ph,.photo img{display:block;width:100%;aspect-ratio:4/3;border-radius:14px;object-fit:cover}
+.photo .ph{display:grid;place-items:center;border:2px dashed var(--line);background:repeating-linear-gradient(135deg,color-mix(in srgb,var(--surge) 8%,transparent) 0 14px,transparent 14px 28px);color:var(--mute);font-size:15px}
+.photo figcaption{color:var(--mute);font-size:14px;margin-top:10px}
+.tl{list-style:none;margin:0;padding:0;display:grid;gap:0}
+.tl li{display:grid;grid-template-columns:5.2em minmax(0,1fr);gap:16px;padding:14px 0;border-bottom:1px solid var(--line)}
+.tl li:first-child{padding-top:0}
+.tl .yr{font-family:"IBM Plex Mono",monospace;font-size:14px;color:var(--teal);padding-top:2px}
+.tl b{display:block;margin-bottom:4px}
+.tl span:not(.yr){color:var(--mute);font-size:15px}
+@media(max-width:900px){.talks{grid-template-columns:minmax(0,1fr)}}
 /* path */
 .path{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));margin-top:34px;position:relative}
 .path::before{content:"";position:absolute;left:0;right:0;top:15px;height:3px;background:linear-gradient(90deg,var(--surge),var(--teal))}
@@ -214,22 +230,53 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:10px 24px;justify-content:space-bet
 <section class="band pubs" id="publications" style="background:var(--tint)">
   <div class="wrap">
     <h2>Selected work</h2>
-    <ul class="plist">
-      <li><span class="t">Propagation of parametric tropical-cyclone wind-structure biases into storm-surge estimates</span><span class="chip">Submitted to JGR: Oceans</span><span class="a">Nain G., Pringle W., Xue P., Wang J.</span></li>
-      <li><span class="t">Assessing student competency gains in a field-based meteorological measurements course</span><span class="chip">Submitted to BAMS</span><span class="a">Desai A. R., Perlinger J., Rowe A., Brueshaber S., Chaudhry S. K., Nain G., Wagner T. J., Hallar A. G. (2026)</span></li>
-      <li><span class="t">Physics-Guided Multimodal Learning of Tropical Cyclone Wind Structure from Airborne Radar and Satellite Observations</span><span class="chip">Prepared for JGR: Machine Learning and Computation · Presented at AGU26 (NH43C-2483)</span><span class="a">Nain G., Xue P., Pringle W., Witte M., Kumar S. (2026)</span></li>
-      <li><span class="t"><a href="https://doi.org/10.5194/wes-11-1321-2026">Fully coupled, high-resolution atmosphere–ocean–wave simulations of the offshore wind energy environment during Hurricane Henri (2021)</a></span><span class="chip">Published, Wind Energy Science</span><span class="a">Jung C., Xue P., Huang C., Pringle W., Biswas M., Nain G., Wang J. (2026). 11(4), 1321–1341</span></li>
-      <li><span class="t">Coupled ocean–wave–atmosphere feedbacks shaping hurricane wind structure</span><span class="chip">Prepared for JGR: Atmospheres · First Place, AMS Hurricanes Conference 2026</span><span class="a">Nain G., Xue P., Pringle W., Huang C., Jung C., Wang J., Shaw R. A.</span></li>
-      <li><span class="t">Updates on the Hurricane Risk Calculator: App capabilities, risk messaging, and pilot testing</span><span class="chip">UCAR report</span><span class="a">Vigh J. L., Smith D. J., Hahn D. T., … Nain G., et al. (2025)</span></li>
-    </ul>
-    <h3 style="margin-top:40px">Talks and conference presentations</h3>
-    <div class="kit">
-      <div><b>2026 · AGU Fall Meeting</b><span>Physics-guided multimodal learning of tropical-cyclone wind structure from airborne radar and satellite observations (poster NH43C-2483).</span></div>
-      <div><b>2026 · 37th AMS Conference on Hurricanes and Tropical Meteorology</b><span>Coupled ocean–wave–atmosphere feedbacks shaping the wind structure of Hurricane Delta (2020), first-place student poster. Leveraging synthetic aperture radar and machine learning to refine tropical-cyclone surface winds.</span></div>
-      <div><b>2025 · AMS Annual Meeting and NAWEA/WindTech</b><span>Large-scale control of extreme tropical-cyclone seasons (105th AMS Annual Meeting). Ocean and wave-induced feedback on hurricane wind structure (NAWEA/WindTech).</span></div>
-      <div><b>2024 · AGU, AMS and Hurricane Risk symposium</b><span>Parametric wind forcing and modeled storm surge (oral). Extreme winds at turbine hub height. Dynamic steering-flow track uncertainty (AMS AOFD). Parametric and ML approaches for offshore hurricane winds (AMS Hurricanes; Hurricane Risk in a Changing Climate symposium).</span></div>
-      <div><b>2022–2023 · AGU and AMS</b><span>Physical consistency of synthetic tracks (AGU, AMS). Role of background flow in hurricane surge risk (AGU oral). Sensitivity of verification metrics to sharpness and correlation (AMS oral).</span></div>
+    <p class="lead" style="margin-top:14px">Papers, talks and recognition from my doctoral and postdoctoral research.</p>
+
+    <h3 class="subhead">Papers</h3>
+    <div class="pgroup">
+      <p class="glabel">Published</p>
+      <ul class="plist">
+        <li><span class="t"><a href="https://doi.org/10.5194/wes-11-1321-2026">Fully coupled, high-resolution atmosphere–ocean–wave simulations of the offshore wind energy environment during Hurricane Henri (2021)</a></span><span class="chip">Wind Energy Science</span><span class="a">Jung C., Xue P., Huang C., Pringle W., Biswas M., Nain G., Wang J. (2026). 11(4), 1321–1341</span></li>
+      </ul>
     </div>
+    <div class="pgroup">
+      <p class="glabel">Submitted</p>
+      <ul class="plist">
+        <li><span class="t">Propagation of parametric tropical-cyclone wind-structure biases into storm-surge estimates</span><span class="chip">JGR: Oceans</span><span class="a">Nain G., Pringle W., Xue P., Wang J.</span></li>
+        <li><span class="t">Assessing student competency gains in a field-based meteorological measurements course</span><span class="chip">BAMS</span><span class="a">Desai A. R., Perlinger J., Rowe A., Brueshaber S., Chaudhry S. K., Nain G., Wagner T. J., Hallar A. G. (2026)</span></li>
+      </ul>
+    </div>
+    <div class="pgroup">
+      <p class="glabel">Manuscripts ready for submission</p>
+      <ul class="plist">
+        <li><span class="t">Physics-Guided Multimodal Learning of Tropical Cyclone Wind Structure from Airborne Radar and Satellite Observations</span><span class="chip">JGR: Machine Learning and Computation</span><span class="a">Nain G., Xue P., Pringle W., Witte M., Kumar S. · Presented at AGU26 (NH43C-2483)</span></li>
+        <li><span class="t">Coupled ocean–wave–atmosphere feedbacks shaping hurricane wind structure</span><span class="chip">JGR: Atmospheres</span><span class="a">Nain G., Xue P., Pringle W., Huang C., Jung C., Wang J., Shaw R. A. · First Place, AMS Hurricanes Conference 2026</span></li>
+      </ul>
+    </div>
+    <div class="pgroup">
+      <p class="glabel">Technical reports</p>
+      <ul class="plist">
+        <li><span class="t">Updates on the Hurricane Risk Calculator: App capabilities, risk messaging, and pilot testing</span><span class="chip">UCAR report</span><span class="a">Vigh J. L., Smith D. J., Hahn D. T., … Nain G., et al. (2025)</span></li>
+      </ul>
+    </div>
+
+    <h3 class="subhead">Talks and conference presentations</h3>
+    <div class="talks">
+      <figure class="photo" id="talk-photo">
+        <!-- Photo goes here: replace this div with <img src="photos/ams2026-poster.jpg" alt="..."> -->
+        <div class="ph" aria-hidden="true"><span>Photo coming soon</span></div>
+        <figcaption>First-place student poster, 37th AMS Conference on Hurricanes and Tropical Meteorology, 2026.</figcaption>
+      </figure>
+      <ol class="tl">
+        <li><span class="yr">2026</span><div><b>AGU Fall Meeting</b><span>Physics-guided multimodal learning of tropical-cyclone wind structure from airborne radar and satellite observations (poster NH43C-2483).</span></div></li>
+        <li><span class="yr">2026</span><div><b>37th AMS Conference on Hurricanes and Tropical Meteorology</b><span>Coupled ocean–wave–atmosphere feedbacks shaping the wind structure of Hurricane Delta (2020), first-place student poster. Leveraging synthetic aperture radar and machine learning to refine tropical-cyclone surface winds (oral).</span></div></li>
+        <li><span class="yr">2025</span><div><b>105th AMS Annual Meeting · NAWEA/WindTech</b><span>Large-scale control of extreme tropical-cyclone seasons. Ocean and wave-induced feedback on hurricane wind structure (oral).</span></div></li>
+        <li><span class="yr">2024</span><div><b>AGU · AMS · Hurricane Risk symposium</b><span>Parametric wind forcing and modeled storm surge (oral). Extreme winds at turbine hub height. Dynamic steering-flow track uncertainty (AMS AOFD). Parametric and ML approaches for offshore hurricane winds.</span></div></li>
+        <li><span class="yr">2022–23</span><div><b>AGU · AMS</b><span>Physical consistency of synthetic tracks. Role of background flow in hurricane surge risk (AGU oral). Sensitivity of verification metrics to sharpness and correlation (AMS oral).</span></div></li>
+      </ol>
+    </div>
+
+    <h3 class="subhead">Honors and awards</h3>
     <div class="honors">
       <div class="honor"><b>Graduate Research Fellowship</b><span>Argonne National Laboratory, supporting doctoral research 2022–2026</span></div>
       <div class="honor top"><b>First Place, Outstanding Student Poster</b><span>37th AMS Conference on Hurricanes and Tropical Meteorology, 2026, coupled feedbacks in Hurricane Delta</span></div>
@@ -237,7 +284,6 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:10px 24px;justify-content:space-bet
       <div class="honor"><b>Top-10 Semifinalist, 3MT</b><span>Michigan Tech, 2024 and 2025</span></div>
       <div class="honor"><b>Outstanding Graduate Award</b><span>Geodata Science, Purdue University, 2022</span></div>
       <div class="honor"><b>First Place, One-Minute Thesis</b><span>Earth, Atmospheric and Planetary Sciences, Purdue, 2019</span></div>
-    </div>
   </div>
 </section>
 
