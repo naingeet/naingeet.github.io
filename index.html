@@ -130,6 +130,16 @@ nav ul a:hover{color:#fff}
 .edu b{display:block}
 .edu span{color:var(--mute);font-size:15px}
 .headshot{display:block;width:180px;height:180px;border-radius:50%;object-fit:cover;object-position:50% 30%;border:4px solid var(--card);box-shadow:0 0 0 2px var(--teal);margin-bottom:24px}
+.field{display:grid;grid-template-columns:minmax(0,1.45fr) minmax(0,.7fr);gap:18px;margin-top:28px}
+.field figure,.awardpics figure{margin:0}
+.field img{display:block;width:100%;height:clamp(260px,34vw,420px);object-fit:cover;border-radius:14px}
+.field figure:last-child img{object-position:50% 65%}
+.field figcaption,.awardpics figcaption{color:var(--mute);font-size:14px;margin-top:8px}
+.awardpics{display:grid;grid-template-columns:minmax(0,.743fr) minmax(0,1.333fr) minmax(0,.667fr);gap:16px;margin-top:22px;align-items:start}
+.awardpics img{display:block;width:100%;height:auto;border-radius:14px}
+.photostack{display:grid;gap:22px}
+.photo img.wide{aspect-ratio:4/3}
+@media (max-width:720px){.field,.awardpics{grid-template-columns:1fr}.field img{height:auto}}
 .gallery{display:grid;grid-template-columns:repeat(auto-fit,minmax(15em,1fr));gap:18px;margin-top:28px}
 .gallery figure{margin:0}
 .gallery img{display:block;width:100%;height:auto;aspect-ratio:3/4;object-fit:cover;border-radius:14px;background:var(--card)}
@@ -249,6 +259,11 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:10px 24px;justify-content:space-bet
       <div><b>Fire weather with WRF-SFIRE (hands-on)</b><span>Diablo wind cases with station data and soundings, then coupled fire–atmosphere runs in WRF-SFIRE, designed the way I built coupled WRF–FVCOM–SWAN experiments: one feedback at a time.</span></div>
       <div><b>Climate risk with industry partners (hands-on)</b><span>From hazard to risk, drawing on Moody's RMS and the Argonne–AT&amp;T resilience project: event sets, parametric winds and return-period maps, with questions posed by utility and insurance partners.</span></div>
       <div><b>AI modeling (hands-on)</b><span>Run and verify a pretrained AI weather model, then train a physics-guided correction and test its physical consistency.</span></div>
+      <div><b>Atmospheric observations and measurements (hands-on)</b><span>Radiosonde launches, surface and remote-sensing instruments such as AERI, and turning raw measurements into quality-controlled profiles, taught the way the field class below works.</span></div>
+    </div>
+    <div class="field">
+      <figure><img src="photos/obs-class-aeri.jpg" width="1100" height="825" alt="Geeta in a safety vest reviewing AERI temperature and humidity profiles on screens inside a University of Wisconsin–Madison mobile observing lab" loading="lazy"><figcaption>Atmospheric observations and measurements class: reading AERI temperature and humidity profiles inside the University of Wisconsin–Madison mobile lab.</figcaption></figure>
+      <figure><img src="photos/obs-class-balloon.jpg" width="800" height="1265" alt="Two people in safety vests watching a weather balloon rise after launch from a grassy field" loading="lazy"><figcaption>Radiosonde balloon launch in the same class.</figcaption></figure>
     </div>
   </div>
 </section>
@@ -288,10 +303,16 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:10px 24px;justify-content:space-bet
 
     <h3 class="subhead">Talks and conference presentations</h3>
     <div class="talks">
+      <div class="photostack">
       <figure class="photo" id="talk-photo">
         <img src="photos/nawea2025.jpg" width="639" height="720" alt="Geeta Nain beside the NAWEA/WindTech 2025 welcome banner at the University of Texas at Dallas" loading="lazy">
         <figcaption>NAWEA/WindTech 2025, Dallas, Texas, where I presented multi-storm results on ocean and wave feedbacks on hurricane winds.</figcaption>
       </figure>
+      <figure class="photo">
+        <img class="wide" src="photos/ams2026-poster.jpg" width="1100" height="825" alt="Geeta Nain presenting her poster on coupled atmosphere–ocean–wave feedbacks in Hurricane Delta at the AMS Hurricane Conference 2026" loading="lazy">
+        <figcaption>37th AMS Conference on Hurricanes and Tropical Meteorology, 2026, with the Hurricane Delta poster that won first place.</figcaption>
+      </figure>
+      </div>
       <ol class="tl">
         <li><span class="yr">2026</span><div><b>AGU Fall Meeting</b><span>Physics-guided multimodal learning of tropical-cyclone wind structure from airborne radar and satellite observations (poster NH43C-2483).</span></div></li>
         <li><span class="yr">2026</span><div><b>37th AMS Conference on Hurricanes and Tropical Meteorology</b><span>Coupled ocean–wave–atmosphere feedbacks shaping the wind structure of Hurricane Delta (2020), first-place student poster. Leveraging synthetic aperture radar and machine learning to refine tropical-cyclone surface winds (oral).</span></div></li>
@@ -310,6 +331,12 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:10px 24px;justify-content:space-bet
       <div class="honor"><b>Top-10 Semifinalist, 3MT</b><span>Michigan Tech, 2024 and 2025</span></div>
       <div class="honor"><b>Outstanding Graduate Award</b><span>Geodata Science, Purdue University, 2022</span></div>
       <div class="honor"><b>First Place, One-Minute Thesis</b><span>Earth, Atmospheric and Planetary Sciences, Purdue, 2019</span></div>
+    </div>
+    <div class="awardpics">
+      <figure><img src="photos/ams2026-certificate.jpg" width="700" height="942" alt="Geeta holding her AMS First Place Outstanding Student Poster Presentation certificate" loading="lazy"><figcaption>AMS first-place student poster certificate, 2026.</figcaption></figure>
+      <figure><img src="photos/ams2026-awardees.jpg" width="1100" height="825" alt="Student award winners holding certificates on stage at the 37th AMS Conference on Hurricanes and Tropical Meteorology" loading="lazy"><figcaption>With fellow student award winners at the 37th AMS Conference on Hurricanes and Tropical Meteorology.</figcaption></figure>
+      <figure><img src="photos/colloquium2025.jpg" width="700" height="1050" alt="Geeta explaining her hurricane boundary-layer poster at the Michigan Tech Graduate Research Colloquium" loading="lazy"><figcaption>Graduate Research Colloquium, Michigan Tech, 2025 (first place).</figcaption></figure>
+    </div>
   </div>
 </section>
 
