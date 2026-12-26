@@ -125,6 +125,21 @@ nav ul a:hover{color:#fff}
 .stop h3{font-size:19px;margin:6px 0 6px}
 .stop p{font-size:15px;color:var(--mute);margin:0}
 /* toolkit */
+.phl{margin-top:34px;padding:26px;background:var(--card);border:1px solid var(--line);border-radius:16px;border-top:4px solid var(--amber)}
+.phl h3{font-family:Fraunces,Georgia,serif;font-size:clamp(22px,2.4vw,28px);margin:4px 0 14px}
+.phl-text{max-width:75ch}
+.phl-text p{margin:0 0 12px}
+.phl-cite{font-size:14px;color:var(--mute)}
+.phl-figs{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin-top:18px}
+.phl-figs figure{margin:0}
+.phl-figs img{display:block;width:100%;height:auto;border-radius:10px;border:1px solid var(--line);background:#fff}
+.phl-charts{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.phl-charts svg{width:100%;height:auto;display:block}
+.phl-charts .ct{font:600 14px Inter,sans-serif;fill:var(--ink)}
+.phl-charts .cl{font:13px Inter,sans-serif;fill:var(--mute)}
+.phl-charts .cv{font:600 13px Inter,sans-serif;fill:var(--ink)}
+.phl-fig figcaption{font-size:13px;color:var(--mute);margin-top:6px}
+@media(max-width:760px){.phl-figs{grid-template-columns:1fr}}
 .tintro{max-width:62ch;color:var(--mute);margin:10px 0 0}
 .tmap{display:grid;gap:18px;margin-top:26px}
 .trow{display:grid;grid-template-columns:minmax(0,.85fr) 34px minmax(0,2fr);gap:16px;align-items:stretch;padding:22px;background:var(--card);border:1px solid var(--line);border-radius:16px;border-left:5px solid var(--teal)}
@@ -293,6 +308,19 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:10px 24px;justify-content:space-bet
         </article>
       </div>
     </div>
+    <article class="phl">
+      <p class="tlabel">Project highlight · submitted to JGR: Oceans</p>
+      <h3>Why a hurricane's outer winds matter for storm surge</h3>
+      <div class="phl-text">
+          <p>Storm surge depends on how far a hurricane's winds reach, not only on how strong they are. We tested three fast wind models, Holland, CLE15 and GAHM, on 35 storms that affected the U.S. coast between 2010 and 2020, and compared the surge they produced with tide-gauge records.</p>
+          <p>Holland and CLE15 do not use observed outer wind radii and tend to make storms too small. Both underpredicted peak surge more than GAHM, which is fitted to those observations, and the gap was largest inside the area of gale-force winds. GAHM also detected 61% of the gauge peaks where surge reached 1 m, against 44% for CLE15 and 24% for Holland. The trade-off is more false alarms: 36, against 15 and 4.</p>
+          <p class="phl-cite">Nain, G., Pringle, W. J., Xue, P., &amp; Wang, J. Manuscript submitted to <i>JGR: Oceans</i>. Data: <a href="https://doi.org/10.5281/zenodo.24670188">doi.org/10.5281/zenodo.24670188</a></p>
+        </div>
+        <div class="phl-figs">
+          <figure><a href="photos/surge-models.png"><img src="photos/surge-models.png" width="1600" height="1010" alt="Bar charts: Holland underpredicts peak surge most (0.38 m in the inner gale region versus 0.22 for CLE15 and 0.12 for GAHM); GAHM detects 74 of 122 observed 1 m surge peaks versus 54 for CLE15 and 29 for Holland, with 36 false alarms versus 15 and 4." loading="lazy"></a></figure>
+          <figure><a href="photos/storms-fullness.png"><img src="photos/storms-fullness.png" width="1600" height="1010" alt="Dot chart of the 35 storms ranked by fullness, from Colin 2016 (below zero) to Irma 2017 (about 0.9); 11 storms below 0.4, 7 between 0.4 and 0.6, 10 between 0.6 and 0.8, and 7 at 0.8 and above." loading="lazy"></a></figure>
+        </div>
+    </article>
   </div>
 </section>
 
