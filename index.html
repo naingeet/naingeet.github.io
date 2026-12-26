@@ -140,6 +140,16 @@ nav ul a:hover{color:#fff}
 .photostack{display:grid;gap:22px}
 .photo img.wide{aspect-ratio:4/3}
 @media (max-width:720px){.field,.awardpics{grid-template-columns:1fr}.field img{height:auto}}
+.hl{display:grid;grid-template-columns:repeat(auto-fit,minmax(15.5em,1fr));gap:18px;margin-top:28px}
+.hl article{display:flex;flex-direction:column;background:var(--card);border:1px solid var(--line);border-radius:14px;overflow:hidden}
+.hl img,.hl .tile{display:block;width:100%;height:auto;aspect-ratio:4/3;object-fit:cover}
+.hl .tile{display:grid;place-content:center;gap:6px;text-align:center;padding:18px;background:linear-gradient(150deg,var(--storm),#1d5a73);color:#fff}
+.hl .tile b{font-family:Fraunces,Georgia,serif;font-size:22px;font-weight:600}
+.hl .tile span{font-size:14px;opacity:.85}
+.hl .body{padding:16px 18px 20px}
+.hl time{font-family:"IBM Plex Mono",monospace;font-size:13px;color:var(--teal)}
+.hl h3{font-size:18px;margin:6px 0 8px}
+.hl p{margin:0;color:var(--mute);font-size:15px}
 .gallery{display:grid;grid-template-columns:repeat(auto-fit,minmax(15em,1fr));gap:18px;margin-top:28px}
 .gallery figure{margin:0}
 .gallery img{display:block;width:100%;height:auto;aspect-ratio:3/4;object-fit:cover;border-radius:14px;background:var(--card)}
@@ -168,6 +178,7 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:10px 24px;justify-content:space-bet
       Geeta Nain
     </a>
     <ul>
+      <li><a href="#highlights">Highlights</a></li>
       <li><a href="#research">Research</a></li>
       <li><a href="#agenda">Agenda</a></li>
       <li><a href="#teaching">Teaching</a></li>
@@ -202,6 +213,30 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:10px 24px;justify-content:space-bet
 </header>
 
 <main>
+<section class="band" id="highlights" style="background:var(--tint)">
+  <div class="wrap">
+    <h2>Highlights</h2>
+    <div class="hl">
+      <article>
+        <div class="tile" role="img" aria-label="Naval Postgraduate School, Monterey, California"><b>Naval Postgraduate School</b><span>Monterey, California</span></div>
+        <div class="body"><time datetime="2026-08">Aug 2026</time><h3>Postdoctoral transition</h3><p>After completing her Ph.D. research in the Department of Civil, Environmental, and Geospatial Engineering at Michigan Tech, Nain joined the U.S. Naval Postgraduate School in Monterey, California, as an ORISE Postdoctoral Researcher studying cloud dynamics and mesoscale atmospheric processes.</p></div>
+      </article>
+      <article>
+        <img src="photos/ams2026-certificate.jpg" width="700" height="942" style="object-position:50% 45%" alt="Geeta holding her AMS First Place Outstanding Student Poster Presentation certificate" loading="lazy">
+        <div class="body"><time datetime="2026-04">Apr 2026</time><h3>AMS First Place Poster Award</h3><p>Advised by Dr. Pengfei Xue, Nain won First Place for Outstanding Student Poster Presentation at the American Meteorological Society 37th Conference on Hurricanes and Tropical Meteorology for her study on coupled ocean–wave–atmosphere feedbacks during Hurricane Delta.</p></div>
+      </article>
+      <article>
+        <a class="tile" href="https://doi.org/10.5194/wes-11-1321-2026" style="text-decoration:none"><b>Wind Energy Science</b><span>Hurricane Henri (2021) · 11(4), 1321–1341</span></a>
+        <div class="body"><time datetime="2026">2026</time><h3>Wind Energy Science publication</h3><p>She co-authored a peer-reviewed paper in Wind Energy Science examining high-resolution atmosphere–ocean–wave simulations of Hurricane Henri (2021) and its impacts on offshore wind energy environments.</p></div>
+      </article>
+      <article>
+        <img src="photos/nawea2025.jpg" width="800" height="901" style="object-position:50% 40%" alt="Geeta Nain beside the NAWEA/WindTech 2025 welcome banner in Dallas" loading="lazy">
+        <div class="body"><time datetime="2025-10">Oct 2025</time><h3>NAWEA/WindTech conference presentation</h3><p>Supported by a Great Lakes Research Center travel grant, she presented her work on coupled ocean–wave interactions in multi-storm hazard modeling in Dallas, Texas.</p></div>
+      </article>
+    </div>
+  </div>
+</section>
+
 <section class="band" id="research">
   <div class="wrap">
     <h2>Forecasts and hazard models get storm structure wrong. My work traces where, and fixes it.</h2>
