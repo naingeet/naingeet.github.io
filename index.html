@@ -181,6 +181,8 @@ nav ul a:hover{color:#fff}
 .kit div{padding:18px 20px;border:1px solid var(--line);border-radius:12px;background:var(--card)}
 .kit b{display:block;margin-bottom:6px}
 .kit span{color:var(--mute);font-size:15px}
+.kit .kit-sub{display:block;font-style:normal;font-size:13.5px;color:#A4500F;margin:-2px 0 8px;font-weight:500}
+@media(min-width:900px){.kit.agenda4{grid-template-columns:repeat(2,1fr)}}
 /* about */
 .about{display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,1fr);gap:clamp(24px,4vw,56px);margin-top:26px}
 .edu{list-style:none;margin:0;padding:0;display:grid;gap:14px}
@@ -376,11 +378,12 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:10px 24px;justify-content:space-bet
 <section class="band" id="agenda" style="background:var(--tint)">
   <div class="wrap">
     <h2>Where the research goes next</h2>
-    <p class="lead" style="margin-top:14px">Three connected directions, one method: keep physics as the baseline, learn only what it misses, and test every correction on storms and events the model has never seen.</p>
-    <div class="kit">
-      <div><b>Boundary-layer and coupled processes with physics-informed AI</b><span>Learning surface exchange and near-surface wind corrections from my coupled WRF–FVCOM–SWAN experiments, where ocean cooling, wave roughness and sea spray are switched on one at a time. Fusing airborne Doppler radar, satellite SAR and in situ data with high-resolution simulations, and building hybrid, interpretable models whose outputs stay physically consistent.</span></div>
-      <div><b>Trustworthy AI forecasts of high-impact weather</b><span>Testing whether AI weather models are right for the right reasons: diagnosing moisture transport, lifting and stability in atmospheric rivers and extreme rainfall, boundary-layer winds in downslope and fire-weather events, and tropical-cyclone structure, then correcting regime-dependent errors.</span></div>
-      <div><b>From forecast error to hazard</b><span>Following errors into the decisions they affect: storm surge with ADCIRC, flooding with Argonne and EyeClimate (AI rainfall forecasts, IMERG and flood models), and wind risk built on my catastrophe-modeling work at Moody's RMS.</span></div>
+    <p class="lead" style="margin-top:14px">Four connected directions, one method: keep physics as the baseline, learn only what it misses, and test every correction on storms and events the model has never seen.</p>
+    <div class="kit agenda4">
+      <div><b>Climate-informed hurricane risk</b><em class="kit-sub">Hurricane structure through theory and coupled numerical modeling</em><span>Pairing wind-structure theory and parametric models with coupled WRF–FVCOM–SWAN simulations to pin down where the maximum wind sits and how far damaging winds reach, then following those errors into storm surge with ADCIRC and into wind risk, building on my catastrophe-modeling work at Moody's RMS.</span></div>
+      <div><b>Air–sea interaction</b><em class="kit-sub">Boundary-layer processes in extreme winds</em><span>Switching ocean cooling, wave roughness and sea spray on one at a time to see how each changes surface exchange and near-surface winds, and using satellite SAR to observe the marine boundary layer, cold pools and cloud structure at NPS.</span></div>
+      <div><b>Physics-guided AI</b><em class="kit-sub">Forecasting extreme weather and its hazards</em><span>Fusing airborne Doppler radar, satellite SAR and simulations into hybrid, interpretable models that stay physically consistent, and testing whether AI weather models are right for the right reasons in tropical cyclones, atmospheric rivers, extreme rainfall and fire weather.</span></div>
+      <div><b>Interdisciplinary research experience</b><em class="kit-sub">National labs, industry and academia</em><span>Each direction draws on work across Argonne National Laboratory, NREL's Kestrel supercomputer, Moody's RMS, EyeClimate and the Naval Postgraduate School, linking atmospheric physics to flood, surge and wind-risk decisions. <a href="#partners">See the experience</a>.</span></div>
     </div>
   </div>
 </section>
