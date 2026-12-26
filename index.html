@@ -210,7 +210,8 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:10px 24px;justify-content:space-bet
     <p class="role">Atmospheric scientist and educator working on boundary-layer and coupled air–sea processes in extreme winds, physics-guided AI, and forecasting of high-impact weather and its hazards.</p>
     <p class="tag">Physics-guided AI for forecasting extreme weather.</p>
     <div class="btns">
-      <a class="btn pri" href="#partners">Interdisciplinary research experience</a>
+      <a class="btn pri" href="#partners" data-tab="tab-labs">Interdisciplinary research experience</a>
+      <a class="btn sec" href="#partners" data-tab="tab-ind">Industry experience</a>
     </div>
   </div>
   <p class="credit">Hurricane Delta over the Gulf of Mexico, 8 October 2020, 21:11 UTC. NOAA GOES-16 ABI imagery, natural color.</p>
@@ -582,6 +583,7 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:10px 24px;justify-content:space-bet
   const show=t=>{tabs.forEach(b=>{const on=b===t;b.setAttribute('aria-selected',on);b.tabIndex=on?0:-1;document.getElementById(b.getAttribute('aria-controls')).hidden=!on;});};
   tabs.forEach((b,i)=>{b.addEventListener('click',()=>show(b));b.addEventListener('keydown',e=>{const d=e.key==='ArrowRight'?1:e.key==='ArrowLeft'?-1:0;if(d){const n=tabs[(i+d+tabs.length)%tabs.length];n.focus();show(n);}});});
   if(tabs.length)show(tabs[0]);
+  document.querySelectorAll("a[data-tab]").forEach(a=>a.addEventListener("click",()=>{const t=document.getElementById(a.dataset.tab);if(t)show(t);}));
 }
 </script>
 </body>
