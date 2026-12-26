@@ -175,11 +175,13 @@ nav ul a:hover{color:#fff}
 .field figcaption,.awardpics figcaption{color:var(--mute);font-size:14px;margin-top:8px}
 .awardpics{display:grid;grid-template-columns:minmax(0,.743fr) minmax(0,1.333fr) minmax(0,.667fr);gap:16px;margin-top:22px;align-items:start}
 .awardpics img{display:block;width:100%;height:auto;border-radius:14px}
+.awardpics.two{grid-template-columns:minmax(0,1.486fr) minmax(0,1.294fr)}
+.awardpics.two img[src*="scan"]{border:1px solid var(--line)}
 .photostack{display:grid;gap:22px}
 .photo img.wide{aspect-ratio:4/3}
 @media (max-width:720px){.field,.awardpics{grid-template-columns:1fr}.field img{height:auto}}
 .hl{display:grid;grid-template-columns:repeat(auto-fit,minmax(15.5em,1fr));gap:18px;margin-top:28px}
-@media(min-width:900px){.hl .hl-wide{grid-column:1/-1;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);align-items:center}.hl .hl-wide img{aspect-ratio:auto;height:100%;max-height:340px;object-fit:contain;background:#fff}}
+@media(min-width:900px){.hl{grid-template-columns:repeat(3,1fr)}.hl .hl-wide{grid-column:1/-1;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);align-items:center}.hl .hl-wide img{aspect-ratio:auto;height:100%;max-height:340px;object-fit:contain;background:#fff}}
 .hl article{display:flex;flex-direction:column;background:var(--card);border:1px solid var(--line);border-radius:14px;overflow:hidden}
 .hl img,.hl .tile{display:block;width:100%;height:auto;aspect-ratio:4/3;object-fit:cover}
 .hl .tile{display:grid;place-content:center;gap:6px;text-align:center;padding:18px;background:linear-gradient(150deg,var(--storm),#1d5a73);color:#fff}
@@ -278,7 +280,11 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:10px 24px;justify-content:space-bet
         <img src="photos/nawea2025.jpg" width="800" height="901" style="object-position:50% 40%" alt="Geeta Nain beside the NAWEA/WindTech 2025 welcome banner in Dallas" loading="lazy">
         <div class="body"><time datetime="2025-10">Oct 2025</time><h3>NAWEA/WindTech conference presentation</h3><p>Supported by a Great Lakes Research Center travel grant, she presented her work on coupled ocean–wave interactions in multi-storm hazard modeling in Dallas, Texas.</p></div>
       </article>
-      <article class="hl-wide">
+      <article>
+        <a href="photos/colloquium2025-winners.jpg"><img src="photos/colloquium2025-winners.jpg" width="1100" height="740" style="object-position:20% 50%" alt="Geeta Nain holding her first-place certificate beside the second- and third-place winners at the Michigan Tech Graduate Research Colloquium" loading="lazy"></a>
+        <div class="body"><time datetime="2025">2025</time><h3>First place, Graduate Research Colloquium</h3><p>Nain won first place in the poster session of Michigan Tech's Graduate Research Colloquium for her hurricane research. <a href="https://lnkd.in/p/grwW5jis">Michigan Tech announcement</a></p></div>
+      </article>
+      <article>
         <a href="photos/gdsp-award-2023.jpg"><img src="photos/gdsp-award-2023.jpg" width="1100" height="866" style="object-position:50% 50%" alt="Purdue EAPS certificate awarding Geeta Nain Outstanding GDSP Student, GeoData Science for Professionals, April 20, 2023" loading="lazy"></a>
         <div class="body"><time datetime="2023-04">Apr 2023</time><h3>Outstanding GDSP Student<br><span style="font-weight:400;font-size:15px">GeoData Science for Professionals</span></h3><p>Purdue's Department of Earth, Atmospheric, and Planetary Sciences gave Nain this award, which goes to top graduate student assistants based on coursework or practical research, GPA and advisor recommendations.</p></div>
       </article>
@@ -464,6 +470,10 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:10px 24px;justify-content:space-bet
       <figure><img src="photos/ams2026-certificate.jpg" width="700" height="942" alt="Geeta holding her AMS First Place Outstanding Student Poster Presentation certificate" loading="lazy"><figcaption>AMS first-place student poster certificate, 2026.</figcaption></figure>
       <figure><img src="photos/ams2026-awardees.jpg" width="1100" height="825" alt="Student award winners holding certificates on stage at the 37th AMS Conference on Hurricanes and Tropical Meteorology" loading="lazy"><figcaption>With fellow student award winners at the 37th AMS Conference on Hurricanes and Tropical Meteorology.</figcaption></figure>
       <figure><img src="photos/colloquium2025.jpg" width="700" height="1050" alt="Geeta explaining her hurricane boundary-layer poster at the Michigan Tech Graduate Research Colloquium" loading="lazy"><figcaption>Graduate Research Colloquium, Michigan Tech, 2025 (first place).</figcaption></figure>
+    </div>
+    <div class="awardpics two">
+      <figure><img src="photos/colloquium2025-winners.jpg" width="1100" height="740" alt="Geeta Nain with the second- and third-place winners at the Michigan Tech Graduate Research Colloquium, each holding a certificate" loading="lazy"><figcaption>First, second and third place winners, Graduate Research Colloquium, Michigan Tech, 2025.</figcaption></figure>
+      <figure><img src="photos/ams2026-certificate-scan.jpg" width="1100" height="850" alt="AMS certificate: First Place Outstanding Student Poster Presentation presented to Geeta Nain, MTU, for Coupled Ocean-Wave-Atmosphere Feedbacks Shaping Wind Structure of Hurricane Delta (2020), 37th Conference on Hurricanes and Tropical Meteorology, March 30 to April 3, 2026" loading="lazy"><figcaption>AMS certificate, 37th Conference on Hurricanes and Tropical Meteorology, 2026.</figcaption></figure>
     </div>
   </div>
 </section>
