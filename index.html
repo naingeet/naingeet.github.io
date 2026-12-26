@@ -129,7 +129,7 @@ nav ul a:hover{color:#fff}
 .edu li{padding-bottom:14px;border-bottom:1px solid var(--line)}
 .edu b{display:block}
 .edu span{color:var(--mute);font-size:15px}
-.headshot{display:block;width:180px;height:180px;border-radius:50%;object-fit:cover;object-position:50% 30%;border:4px solid var(--card);box-shadow:0 0 0 2px var(--teal);margin-bottom:24px}
+.headshot{display:block;width:200px;height:auto;border-radius:14px;border:4px solid var(--card);box-shadow:0 0 0 2px var(--teal);margin-bottom:24px}
 .field{display:grid;grid-template-columns:minmax(0,1.45fr) minmax(0,.7fr);gap:18px;margin-top:28px}
 .field figure,.awardpics figure{margin:0}
 .field img{display:block;width:100%;height:clamp(260px,34vw,420px);object-fit:cover;border-radius:14px}
@@ -154,7 +154,7 @@ nav ul a:hover{color:#fff}
 .gallery figure{margin:0}
 .gallery img{display:block;width:100%;height:auto;aspect-ratio:3/4;object-fit:cover;border-radius:14px;background:var(--card)}
 .gallery figcaption{color:var(--mute);font-size:14px;margin-top:8px}
-.heroimg{display:block;width:132px;height:132px;border-radius:50%;object-fit:cover;border:4px solid #E9EEF2;box-shadow:0 0 0 3px #E8893A;margin-bottom:22px}
+.heroimg{display:block;width:clamp(130px,15vw,180px);height:auto;aspect-ratio:543/721;border-radius:16px;object-fit:cover;border:4px solid #E9EEF2;box-shadow:0 0 0 3px #E8893A;margin-bottom:22px}
 /* contact */
 .contact{background:var(--storm);color:#E9EEF2}
 .contact h2{color:#fff}
@@ -195,7 +195,7 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:10px 24px;justify-content:space-bet
 <header class="hero" id="top">
   <svg class="storm" id="storm" viewBox="0 0 1600 900" preserveAspectRatio="xMidYMid slice" aria-hidden="true"></svg>
   <div class="txt">
-    <img class="heroimg" src="photos/hero-eye.jpg" width="132" height="132" alt="Portrait of Dr. Geeta Nain">
+    <img class="heroimg" src="photos/hero-portrait.jpg" width="543" height="721" alt="Portrait of Dr. Geeta Nain">
     <h1>Dr. Geeta Nain</h1>
     <p class="role">Atmospheric scientist and educator working on boundary-layer and coupled air–sea processes in extreme winds, physics-guided AI, and forecasting of high-impact weather and its hazards.</p>
     <p class="tag">Physics-guided AI for forecasting extreme weather.</p>
@@ -275,7 +275,6 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:10px 24px;justify-content:space-bet
       <div><b>Boundary-layer and coupled processes with physics-informed AI</b><span>Learning surface exchange and near-surface wind corrections from my coupled WRF–FVCOM–SWAN experiments, where ocean cooling, wave roughness and sea spray are switched on one at a time. Fusing airborne Doppler radar, satellite SAR and in situ data with high-resolution simulations, and building hybrid, interpretable models whose outputs stay physically consistent.</span></div>
       <div><b>Trustworthy AI forecasts of high-impact weather</b><span>Testing whether AI weather models are right for the right reasons: diagnosing moisture transport, lifting and stability in atmospheric rivers and extreme rainfall, boundary-layer winds in downslope and fire-weather events, and tropical-cyclone structure, then correcting regime-dependent errors.</span></div>
       <div><b>From forecast error to hazard</b><span>Following errors into the decisions they affect: storm surge with ADCIRC, flooding with Argonne and EyeClimate (AI rainfall forecasts, IMERG and flood models), and wind risk built on my catastrophe-modeling work at Moody's RMS.</span></div>
-      <div><b>Students at every level</b><span>Undergraduates build event datasets and verification notebooks; graduate students design sensitivity experiments, develop physics-guided corrections and lead papers.</span></div>
     </div>
   </div>
 </section>
@@ -295,6 +294,7 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:10px 24px;justify-content:space-bet
       <div><b>Climate risk with industry partners (hands-on)</b><span>From hazard to risk, drawing on Moody's RMS and the Argonne–AT&amp;T resilience project: event sets, parametric winds and return-period maps, with questions posed by utility and insurance partners.</span></div>
       <div><b>AI modeling (hands-on)</b><span>Run and verify a pretrained AI weather model, then train a physics-guided correction and test its physical consistency.</span></div>
       <div><b>Atmospheric observations and measurements (hands-on)</b><span>Radiosonde launches, surface and remote-sensing instruments such as AERI, and turning raw measurements into quality-controlled profiles, taught the way the field class below works.</span></div>
+      <div><b>Mentoring students at every level</b><span>Undergraduates build event datasets and verification notebooks; graduate students design sensitivity experiments, develop physics-guided corrections and lead papers.</span></div>
     </div>
     <div class="field">
       <figure><img src="photos/obs-class-aeri.jpg" width="1100" height="825" alt="Geeta in a safety vest reviewing AERI temperature and humidity profiles on screens inside a University of Wisconsin–Madison mobile observing lab" loading="lazy"><figcaption>Atmospheric observations and measurements class: reading AERI temperature and humidity profiles inside the University of Wisconsin–Madison mobile lab.</figcaption></figure>
@@ -460,7 +460,7 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:10px 24px;justify-content:space-bet
         <p>I care about research that people can use. As a Distinguished Toastmaster and Professional Development Chair of Michigan Tech's Graduate Student Government, I led programs on research communication and careers, and with Women in Engineering and Women in Physics I organized coding sessions and resilience initiatives.</p>
       </div>
       <div class="side">
-      <img class="headshot" src="photos/headshot.jpg" width="180" height="180" alt="Portrait of Dr. Geeta Nain">
+      <img class="headshot" src="photos/headshot.jpg" width="200" height="182" alt="Portrait of Dr. Geeta Nain">
       <ul class="edu">
         <li><b>Ph.D., Atmospheric Science</b><span>Michigan Technological University, defended August 2026</span></li>
         <li><b>Professional M.S., Geodata Science</b><span>Purdue University, 2022 · Computational Interdisciplinary Graduate Certificate</span></li>
