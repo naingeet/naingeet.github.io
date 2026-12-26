@@ -40,7 +40,11 @@ nav ul a{color:#C9D6E2;text-decoration:none;font-size:15px;padding:10px 0;displa
 nav ul a:hover{color:#fff}
 /* hero */
 .hero{position:relative;background:var(--storm);color:#F2F5F7;min-height:min(86svh,780px);display:grid;align-items:end;overflow:hidden}
-.hero svg.storm{position:absolute;inset:0;width:100%;height:100%}
+.hero svg.storm{display:none}
+.hero .sat{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:68% 50%}
+.hero .shade{position:absolute;inset:0;background:linear-gradient(90deg,rgb(8 22 38 / .9) 0%,rgb(8 22 38 / .72) 38%,rgb(8 22 38 / .15) 70%,rgb(8 22 38 / 0) 100%),linear-gradient(0deg,rgb(8 22 38 / .55),transparent 35%)}
+.hero .credit{position:absolute;right:max(5vw,16px);top:14px;margin:0;font-size:12px;color:rgb(233 238 242 / .75);text-align:right;max-width:60ch}
+@media(max-width:600px){.hero .shade{background:rgb(8 22 38 / .72)}.hero .credit{display:none}}
 .hero .txt{position:relative;padding:clamp(28px,5vw,72px) max(5vw,16px);max-width:760px}
 .hero h1{font-size:clamp(44px,7vw,84px);margin-bottom:14px}
 .hero .role{font-size:clamp(18px,2.2vw,22px);color:#CFE3EA;margin-bottom:22px;max-width:44ch}
@@ -151,6 +155,9 @@ nav ul a:hover{color:#fff}
 .hl time{font-family:"IBM Plex Mono",monospace;font-size:13px;color:var(--teal)}
 .hl h3{font-size:18px;margin:6px 0 8px}
 .hl p{margin:0;color:var(--mute);font-size:15px}
+.cert{margin:28px auto 0;max-width:560px}
+.cert img{display:block;width:100%;height:auto;border-radius:12px;border:1px solid var(--line);box-shadow:0 6px 24px rgb(0 0 0 / .08)}
+.cert figcaption{color:var(--mute);font-size:14px;margin-top:8px;text-align:center}
 .gallery{display:grid;grid-template-columns:repeat(auto-fit,minmax(15em,1fr));gap:18px;margin-top:28px}
 .gallery figure{margin:0}
 .gallery img{display:block;width:100%;height:auto;aspect-ratio:3/4;object-fit:cover;border-radius:14px;background:var(--card)}
@@ -194,6 +201,8 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:10px 24px;justify-content:space-bet
 </nav>
 
 <header class="hero" id="top">
+  <img class="sat" src="photos/hero-delta-goes16.jpg" width="1920" height="1080" alt="" fetchpriority="high">
+  <div class="shade"></div>
   <svg class="storm" id="storm" viewBox="0 0 1600 900" preserveAspectRatio="xMidYMid slice" aria-hidden="true"></svg>
   <div class="txt">
     <img class="heroimg" src="photos/hero-portrait.jpg" width="543" height="721" alt="Portrait of Dr. Geeta Nain">
@@ -201,10 +210,10 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:10px 24px;justify-content:space-bet
     <p class="role">Atmospheric scientist and educator working on boundary-layer and coupled air–sea processes in extreme winds, physics-guided AI, and forecasting of high-impact weather and its hazards.</p>
     <p class="tag">Physics-guided AI for forecasting extreme weather.</p>
     <div class="btns">
-      <a class="btn pri" href="#research">See the research</a>
-      <a class="btn sec" href="#teaching">Teaching</a>
+      <a class="btn pri" href="#partners">Interdisciplinary research experience</a>
     </div>
   </div>
+  <p class="credit">Hurricane Delta over the Gulf of Mexico, 8 October 2020, 21:11 UTC. NOAA GOES-16 ABI imagery, natural color.</p>
   <div class="facts" aria-label="At a glance">
     <div><b>4 years</b><span>building catastrophe models at Moody's RMS</span></div>
     <div><b>35 hurricanes</b><span>used to trace wind-model errors into storm surge</span></div>
@@ -479,12 +488,13 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:10px 24px;justify-content:space-bet
 <section class="band" id="yoga">
   <div class="wrap">
     <h2>Beyond research: yoga and mindfulness</h2>
-    <p class="lead" style="margin-top:14px">Yoga is part of how I stay balanced, and I enjoy sharing it. At Michigan Tech I offered "Mindfulness with Yogeeta", a session on balance, focus and purpose, with the Graduate Student Government and Women in Physics.</p>
+    <p class="lead" style="margin-top:14px">Yoga is part of how I stay balanced, and I enjoy sharing it. At Michigan Tech I offered "Mindfulness with Yogeeta", a session on balance, focus and purpose, with the Graduate Student Government and Women in Physics. In November 2026 I completed a 200-hour yoga teacher certification in Hatha and Vinyasa yoga with YogaRenew, a Yoga Alliance registered school.</p>
     <div class="gallery">
       <figure><img src="photos/yoga-poster.jpg" width="342" height="457" alt="Poster for Mindfulness with Yogeeta, a January 2026 session at Michigan Tech's East Library" loading="lazy"><figcaption>Mindfulness with Yogeeta, Michigan Tech, January 2026</figcaption></figure>
       <figure><img src="photos/yoga-indoor.jpg" width="394" height="526" alt="Geeta seated on a yoga mat with palms together" loading="lazy"><figcaption>A quiet practice</figcaption></figure>
       <figure><img src="photos/yoga-forest.jpg" width="394" height="526" alt="Geeta holding a balance pose among forest trees" loading="lazy"><figcaption>Balance in the woods</figcaption></figure>
     </div>
+    <figure class="cert"><img src="photos/yoga-certificate.jpg" width="1100" height="801" alt="YogaRenew 200 Hour Yoga Teacher Certification in Hatha and Vinyasa Yoga awarded to Geeta Nain, November 20, 2026" loading="lazy"><figcaption>200-hour yoga teacher certification, YogaRenew (RYS 200), November 2026</figcaption></figure>
   </div>
 </section>
 
