@@ -64,6 +64,9 @@ nav ul a:hover{color:#fff}
 .fig svg text{font:13px Inter,sans-serif;fill:var(--mute);paint-order:stroke;stroke:var(--card);stroke-width:4px}
 .figcap{font-size:13.5px;color:var(--mute);margin-top:10px}
 .pillars{display:grid;gap:18px}
+.rphoto{margin:22px 0 0}
+.rphoto img{display:block;width:100%;height:auto;aspect-ratio:2/1;object-fit:cover;object-position:50% 18%;border-radius:14px;border:1px solid var(--line)}
+.rphoto figcaption{color:var(--mute);font-size:14px;margin-top:8px}
 .pillar{padding:20px 22px;background:var(--card);border:1px solid var(--line);border-radius:14px}
 .pillar h3{margin-bottom:8px}
 .pillar p{margin:0;color:var(--ink)}
@@ -308,6 +311,7 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:10px 24px;justify-content:space-bet
       <div>
         <div class="fig" id="prof" role="img" aria-label="Illustration of a hurricane radial wind profile: a parametric curve peaks further out and lower than an observed profile, and the shaded gap between them is the bias that carries into storm-surge estimates."><svg id="profsvg"></svg></div>
         <p class="figcap">Illustrative radial wind profiles. When a parametric model places the peak wind at the wrong radius or decays too fast, the shaded error flows into surge height and footprint.</p>
+        <figure class="rphoto"><a href="photos/ams2026-poster.jpg"><img src="photos/ams2026-poster.jpg" width="1100" height="825" alt="Geeta beside her first-place poster, Coupled atmosphere-ocean-wave feedbacks shaping wind structure of Hurricane Delta (2020), at the AMS hurricane conference" loading="lazy"></a><figcaption>First-place poster on coupled ocean–wave–atmosphere feedbacks in Hurricane Delta (2020), AMS Conference on Hurricanes and Tropical Meteorology, 2026.</figcaption></figure>
       </div>
       <div class="pillars">
         <article class="pillar">
