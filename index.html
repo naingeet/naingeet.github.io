@@ -124,6 +124,21 @@ nav ul a:hover{color:#fff}
 .stop h3{font-size:19px;margin:6px 0 6px}
 .stop p{font-size:15px;color:var(--mute);margin:0}
 /* toolkit */
+.tintro{max-width:62ch;color:var(--mute);margin:10px 0 0}
+.tmap{display:grid;gap:18px;margin-top:26px}
+.trow{display:grid;grid-template-columns:minmax(0,.85fr) 34px minmax(0,2fr);gap:16px;align-items:stretch;padding:22px;background:var(--card);border:1px solid var(--line);border-radius:16px;border-left:5px solid var(--teal)}
+.trow:nth-child(4){border-left-color:var(--amber)}.trow:nth-child(3){border-left-color:var(--surge)}
+.troot h4{font-family:Fraunces,Georgia,serif;font-size:22px;margin:4px 0 12px;line-height:1.2}
+.tnum{font-family:"IBM Plex Mono",monospace;font-size:13px;color:var(--teal)}
+.tlabel{font-family:"IBM Plex Mono",monospace;font-size:12px;letter-spacing:.06em;text-transform:uppercase;color:var(--mute);margin:0 0 8px}
+.troot ul{list-style:none;margin:0;padding:0;display:grid;gap:6px}
+.troot li{font-size:14.5px;padding:6px 10px;border-radius:8px;background:color-mix(in srgb,var(--teal) 10%,transparent);color:var(--ink)}
+.tarrow{display:grid;place-items:center;font-size:26px;color:var(--amber);font-weight:700}
+.tcourses .kit{margin-top:0;grid-template-columns:repeat(auto-fit,minmax(14em,1fr))}
+.tcourses .kit div{background:var(--bg)}
+.tcourses .kit.two{grid-template-columns:repeat(2,minmax(0,1fr))}
+@media(max-width:560px){.tcourses .kit.two{grid-template-columns:1fr}}
+@media(max-width:760px){.trow{grid-template-columns:1fr}.tarrow{transform:rotate(90deg);height:24px}}
 .tsub{margin:26px 0 0;font-size:14px;font-family:"IBM Plex Mono",monospace;letter-spacing:.06em;text-transform:uppercase;color:var(--teal)}
 .tsub+.kit{margin-top:12px}
 .kit{display:grid;grid-template-columns:repeat(auto-fit,minmax(15em,1fr));gap:14px;margin-top:28px}
@@ -296,33 +311,50 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:10px 24px;justify-content:space-bet
   <div class="wrap">
     <h2>Teaching weather the way it is forecast and used</h2>
     <p class="lead" style="margin-top:14px">I want students to learn meteorology from real storms, real forecasting tools and real decisions, the way I learned it in industry and research.</p>
-    <h3 class="subhead">Teaching themes</h3>
-    <h4 class="tsub">Core meteorology</h4>
-    <div class="kit">
-      <div><b>Synoptic meteorology</b><span>Weather-map analysis, steering flow and midlatitude and tropical systems, taught through case studies such as Hurricanes Henri and Delta.</span></div>
-      <div><b>Forecasting and forecast lab</b><span>Ensemble and probabilistic forecasting, verification with METplus, and coaching teams for a national forecasting contest.</span></div>
-      <div><b>Dynamic and mesoscale meteorology</b><span>Balanced flow, vorticity and angular momentum, tropical cyclones and severe winds, with hands-on WRF runs.</span></div>
-      <div><b>Boundary-layer meteorology</b><span>Surface-layer similarity, turbulent fluxes, stability and air–sea exchange, taught through two of my projects: coupled WRF–FVCOM–SWAN hurricane experiments at Argonne, where ocean cooling, wave roughness and sea spray change surface fluxes one at a time, and SAR retrievals of surface winds in convective cold pools at NPS, where students see the marine boundary layer from space.</span></div>
-    </div>
-    <h4 class="tsub">AI and environmental data science</h4>
-    <div class="kit">
-      <div><b>Physics-informed ML for weather and climate</b><span>Machine-learning weather models, physics-guided and hybrid learning, and interpretable AI (SHAP), with storm-held-out testing and open Python notebooks.</span></div>
-      <div><b>Environmental data science</b><span>Working with NetCDF, reanalysis, radar and satellite data in Python: reproducible pipelines, verification and responsible use of AI on HPC.</span></div>
-      <div><b>AI modeling (hands-on)</b><span>Run and verify a pretrained AI weather model, then train a physics-guided correction and test its physical consistency.</span></div>
-    </div>
-    <h4 class="tsub">Observations and field methods</h4>
-    <div class="kit">
-      <div><b>Atmospheric observations and measurements (hands-on)</b><span>Radiosonde launches, surface and remote-sensing instruments such as AERI, and turning raw measurements into quality-controlled profiles, taught the way the field class below works.</span></div>
-    </div>
-    <h4 class="tsub">Climate-informed risk</h4>
-    <div class="kit">
-      <div><b>Climate risk with industry partners (hands-on)</b><span>From hazard to risk, drawing on Moody's RMS and the Argonne–AT&amp;T resilience project: event sets, parametric winds and return-period maps, with questions posed by utility and insurance partners.</span></div>
-      <div><b>Fire weather with WRF-SFIRE (hands-on)</b><span>Diablo wind cases with station data and soundings, then coupled fire–atmosphere runs in WRF-SFIRE, designed the way I built coupled WRF–FVCOM–SWAN experiments: one feedback at a time.</span></div>
-    </div>
-    <h4 class="tsub">Mentoring</h4>
-    <div class="kit">
-      <div><b>Mentoring students at every level</b><span>Undergraduates build event datasets and verification notebooks; graduate students design sensitivity experiments, develop physics-guided corrections and lead papers.</span></div>
-
+    <h3 class="subhead">From research to the classroom</h3>
+    <p class="tintro">Teaching is the part of my work I look forward to most. Each theme below grows out of a project I have worked on, so students learn with the same data, models and questions I use in research.</p>
+    <div class="tmap">
+    <article class="trow">
+      <div class="troot"><span class="tnum">01</span><h4>Core meteorology</h4><p class="tlabel">Rooted in my research</p><ul><li>Hurricane Henri and Delta case studies</li><li>Coupled WRF–FVCOM–SWAN experiments (Argonne)</li><li>SAR winds in convective cold pools (NPS)</li></ul></div>
+      <div class="tarrow" aria-hidden="true">→</div>
+      <div class="tcourses"><p class="tlabel">What students learn</p><div class="kit two">
+          <div><b>Synoptic meteorology</b><span>Weather-map analysis, steering flow and midlatitude and tropical systems, taught through case studies such as Hurricanes Henri and Delta.</span></div>
+          <div><b>Forecasting and forecast lab</b><span>Ensemble and probabilistic forecasting, verification with METplus, and coaching teams for a national forecasting contest.</span></div>
+          <div><b>Dynamic and mesoscale meteorology</b><span>Balanced flow, vorticity and angular momentum, tropical cyclones and severe winds, with hands-on WRF runs.</span></div>
+          <div><b>Boundary-layer meteorology</b><span>Surface-layer similarity, turbulent fluxes, stability and air–sea exchange, taught through two of my projects: coupled WRF–FVCOM–SWAN hurricane experiments at Argonne, where ocean cooling, wave roughness and sea spray change surface fluxes one at a time, and SAR retrievals of surface winds in convective cold pools at NPS, where students see the marine boundary layer from space.</span></div>
+        </div></div>
+    </article>
+    <article class="trow">
+      <div class="troot"><span class="tnum">02</span><h4>AI and environmental data science</h4><p class="tlabel">Rooted in my research</p><ul><li>Physics-guided ML with airborne radar and SAR</li><li>Diffusion models on ALCF Aurora (NPS)</li><li>Probabilistic forecast verification (NCAR)</li></ul></div>
+      <div class="tarrow" aria-hidden="true">→</div>
+      <div class="tcourses"><p class="tlabel">What students learn</p><div class="kit">
+          <div><b>Physics-informed ML for weather and climate</b><span>Machine-learning weather models, physics-guided and hybrid learning, and interpretable AI (SHAP), with storm-held-out testing and open Python notebooks.</span></div>
+          <div><b>Environmental data science</b><span>Working with NetCDF, reanalysis, radar and satellite data in Python: reproducible pipelines, verification and responsible use of AI on HPC.</span></div>
+          <div><b>AI modeling (hands-on)</b><span>Run and verify a pretrained AI weather model, then train a physics-guided correction and test its physical consistency.</span></div>
+        </div></div>
+    </article>
+    <article class="trow">
+      <div class="troot"><span class="tnum">03</span><h4>Observations and field methods</h4><p class="tlabel">Rooted in my research</p><ul><li>Field-based measurements course (BAMS, submitted)</li><li>3D-printed IoT weather stations (NCAR SIParCS)</li><li>Airborne Doppler radar and satellite SAR</li></ul></div>
+      <div class="tarrow" aria-hidden="true">→</div>
+      <div class="tcourses"><p class="tlabel">What students learn</p><div class="kit">
+          <div><b>Atmospheric observations and measurements (hands-on)</b><span>Radiosonde launches, surface and remote-sensing instruments such as AERI, and turning raw measurements into quality-controlled profiles, taught the way the field class below works.</span></div>
+        </div></div>
+    </article>
+    <article class="trow">
+      <div class="troot"><span class="tnum">04</span><h4>Climate-informed risk</h4><p class="tlabel">Rooted in my research</p><ul><li>Catastrophe models at Moody's RMS</li><li>Argonne–AT&amp;T climate-resilience project</li><li>HurricaneRiskCalculator (NCAR) and EyeClimate flooding</li></ul></div>
+      <div class="tarrow" aria-hidden="true">→</div>
+      <div class="tcourses"><p class="tlabel">What students learn</p><div class="kit">
+          <div><b>Climate risk with industry partners (hands-on)</b><span>From hazard to risk, drawing on Moody's RMS and the Argonne–AT&amp;T resilience project: event sets, parametric winds and return-period maps, with questions posed by utility and insurance partners.</span></div>
+          <div><b>Fire weather with WRF-SFIRE (hands-on)</b><span>Diablo wind cases with station data and soundings, then coupled fire–atmosphere runs in WRF-SFIRE, designed the way I built coupled WRF–FVCOM–SWAN experiments: one feedback at a time.</span></div>
+        </div></div>
+    </article>
+    <article class="trow">
+      <div class="troot"><span class="tnum">05</span><h4>Mentoring</h4><p class="tlabel">Rooted in my research</p><ul><li>Two master's students at NPS</li><li>Professional Development Chair, Michigan Tech GSG</li></ul></div>
+      <div class="tarrow" aria-hidden="true">→</div>
+      <div class="tcourses"><p class="tlabel">What students learn</p><div class="kit">
+          <div><b>Mentoring students at every level</b><span>Undergraduates build event datasets and verification notebooks; graduate students design sensitivity experiments, develop physics-guided corrections and lead papers.</span></div>
+        </div></div>
+    </article>
     </div>
     <div class="field">
       <figure><img src="photos/obs-class-aeri.jpg" width="1100" height="825" alt="Geeta in a safety vest reviewing AERI temperature and humidity profiles on screens inside a University of Wisconsin–Madison mobile observing lab" loading="lazy"><figcaption>Atmospheric observations and measurements class: reading AERI temperature and humidity profiles inside the University of Wisconsin–Madison mobile lab.</figcaption></figure>
