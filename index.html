@@ -51,6 +51,10 @@ nav ul a:hover{color:#fff}
 .hero .now-tag{font-family:"IBM Plex Mono",monospace;font-size:12px;letter-spacing:.08em;text-transform:uppercase;padding:3px 9px;border-radius:999px;background:var(--amber);color:#1b1b1b}
 .hero .now-proj{display:block;font-family:"IBM Plex Mono",monospace;font-style:normal;font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:var(--amber);margin-bottom:2px}
 .hero .now-title{font-family:Fraunces,Georgia,serif;font-style:italic;font-size:clamp(18px,2vw,22px);color:#fff;margin:0 0 16px;max-width:36em}
+.hero .areas{list-style:none;padding:0;margin:-14px 0 28px;max-width:46em;color:#CFE3EA;font-size:clamp(17px,1.9vw,20px);line-height:1.45}
+.hero .areas li{padding-left:16px;position:relative;margin:4px 0}
+.hero .areas li::before{content:"";position:absolute;left:0;top:.62em;width:7px;height:7px;border-radius:50%;background:var(--amber)}
+.hero .areas b{color:#fff;font-weight:600}
 .hero .role{font-size:clamp(18px,2.2vw,22px);color:#CFE3EA;margin-bottom:22px;max-width:44ch}
 .hero .tag{font-family:Fraunces,Georgia,serif;font-size:clamp(20px,2.4vw,26px);color:#fff;margin-bottom:26px}
 .btns{display:flex;flex-wrap:wrap;gap:12px}
@@ -260,8 +264,12 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:10px 24px;justify-content:space-bet
     <h1>Dr. Geeta Nain</h1>
     <p class="now"><span class="now-tag">Now</span> <span>ORISE Postdoctoral Researcher, <a href="https://nps.edu" style="color:#fff;text-decoration:underline;text-underline-offset:3px">U.S. Naval Postgraduate School</a></span></p>
     <p class="now-title"><span class="now-proj">Current project</span>SAR and Satellite Remote Sensing of the Marine Boundary Layer and Cloud Structure</p>
-    <p class="role"><span class="now-proj">Research areas</span>Climate-informed hurricane risk, specializing in modeling hurricane structure with theoretical, coupled numerical and physics-guided AI approaches · Boundary-layer and coupled air–sea processes in extreme winds · Forecasting of high-impact weather and its hazards</p>
-    <p class="tag">Physics-guided AI for forecasting extreme weather.</p>
+    <p class="role"><span class="now-proj">Research areas</span></p>
+    <ul class="areas">
+      <li><b>Climate-informed hurricane risk</b>: hurricane structure through theory and coupled numerical modeling</li>
+      <li><b>Air–sea interaction</b>: boundary-layer processes in extreme winds</li>
+      <li><b>Physics-guided AI</b>: forecasting extreme weather and its hazards</li>
+    </ul>
     <div class="btns">
       <a class="btn pri" href="#partners" data-tab="tab-labs">Interdisciplinary research experience</a>
       <a class="btn sec" href="#partners" data-tab="tab-ind">Industry experience</a>
