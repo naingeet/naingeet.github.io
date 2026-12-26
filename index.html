@@ -177,6 +177,10 @@ nav ul a:hover{color:#fff}
 @media(max-width:760px){.trow{grid-template-columns:1fr}.tarrow{transform:rotate(90deg);height:24px}}
 .tsub{margin:26px 0 0;font-size:14px;font-family:"IBM Plex Mono",monospace;letter-spacing:.06em;text-transform:uppercase;color:var(--teal)}
 .tsub+.kit{margin-top:12px}
+.lessons{display:grid;grid-template-columns:repeat(auto-fit,minmax(14em,1fr));gap:14px;margin:26px 0 22px}
+.lessons div{padding:18px 20px 16px;border-radius:12px;background:var(--card);border:1px solid var(--line);border-top:4px solid var(--amber)}
+.lessons .ltag{font-family:"IBM Plex Mono",monospace;font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:#A4500F}
+.lessons p{font-family:Fraunces,Georgia,serif;font-size:clamp(18px,1.9vw,21px);line-height:1.35;margin:6px 0 0}
 .kit{display:grid;grid-template-columns:repeat(auto-fit,minmax(15em,1fr));gap:14px;margin-top:28px}
 .kit div{padding:18px 20px;border:1px solid var(--line);border-radius:12px;background:var(--card)}
 .kit b{display:block;margin-bottom:6px}
@@ -391,9 +395,13 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:10px 24px;justify-content:space-bet
 <section class="band" id="teaching">
   <div class="wrap">
     <h2>A passion for teaching weather the way it is forecast and used</h2>
-    <p class="lead" style="margin-top:14px">My view of teaching is that students understand the atmosphere best when they follow one real storm all the way from physics to forecast to the decision it affects. So I teach the way I do research: start from the physics, add one process at a time and watch what changes. I use real cases such as Hurricanes Henri and Delta, the same tools forecasters and risk modelers use, and the questions I faced in industry and national-lab research.</p>
-    <h3 class="subhead">From research to the classroom</h3>
-    <p class="tintro">Teaching is the part of my work I look forward to most. Industry taught me that a forecast is only as good as the decision it supports. A national lab taught me that a model is only as good as the physics inside it. Academia taught me that an idea matters most once someone else can use it. My classroom brings those three lessons together, so students leave able to read the sky, question a model and explain what it means for the people in a storm's path. Each theme below grows out of a project I have worked on, so students will learn with the same data, models and questions I use in research.</p>
+    <p class="lead" style="margin-top:14px">Teaching is the part of my work I look forward to most. I want every student to follow one real storm from physics, to forecast, to the decision it affects.</p>
+    <div class="lessons">
+      <div><span class="ltag">Industry</span><p>A forecast is only as good as the decision it supports.</p></div>
+      <div><span class="ltag">National lab</span><p>A model is only as good as the physics inside it.</p></div>
+      <div><span class="ltag">Academia</span><p>An idea matters most once someone else can use it.</p></div>
+    </div>
+    <p class="tintro">My classroom brings those three lessons together. I teach the way I do research: start from the physics, add one process at a time and watch what changes, using real cases such as Hurricanes Henri and Delta and the same tools forecasters and risk modelers use. Each theme below grows out of a project I have worked on, so students leave able to read the sky, question a model and explain what it means for the people in a storm's path.</p>
     <div class="tmap">
     <article class="trow">
       <div class="troot"><span class="tnum">01</span><h4>Core meteorology</h4><p class="tlabel">Rooted in my research</p><ul><li>Hurricane Henri and Delta case studies</li><li>Coupled WRF–FVCOM–SWAN experiments (Argonne)</li><li>SAR winds in convective cold pools (NPS)</li><li>3 years as a teaching assistant at Purdue: synoptic weather lab, atmospheric observation, thunderstorms and tornadoes, and climate science</li></ul></div>
