@@ -38,6 +38,14 @@ nav .wrap{display:flex;align-items:center;gap:20px;flex-wrap:wrap;padding:12px m
 nav ul{display:flex;gap:4px 18px;list-style:none;margin:0;padding:0;flex-wrap:wrap}
 nav ul a{color:#C9D6E2;text-decoration:none;font-size:15px;padding:10px 0;display:inline-block}
 nav ul a:hover{color:#fff}
+nav ul a[aria-current]{color:#fff;font-weight:600;box-shadow:inset 0 -3px var(--amber)}
+/* tabs: each .view is one page of the site, switched by the script at the end */
+.view[hidden]{display:none}
+.vhead{background:var(--storm);color:#F2F5F7;padding:clamp(28px,4vw,56px) max(5vw,16px) clamp(20px,2.5vw,32px)}
+.vhead h1{font-size:clamp(34px,5vw,56px)}
+.vhead ul{display:flex;flex-wrap:wrap;gap:0 22px;list-style:none;margin:14px 0 0;padding:0}
+.vhead a{display:inline-block;padding:9px 0;color:#CFE3EA;font-size:15px}
+.vhead a:hover{color:#fff}
 /* hero */
 .hero{position:relative;background:var(--storm);color:#F2F5F7;min-height:min(86svh,780px);display:grid;align-items:end;overflow:hidden}
 .hero svg.storm{display:none}
@@ -252,22 +260,18 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:10px 24px;justify-content:space-bet
       Geeta Nain
     </a>
     <ul>
-      <li><a href="#highlights">Highlights</a></li>
-      <li><a href="#research">Research</a></li>
-      <li><a href="#agenda">Agenda</a></li>
-      <li><a href="#teaching">Teaching</a></li>
-      <li><a href="#mentoring">Mentoring</a></li>
-      <li><a href="#publications">Publications</a></li>
-      <li><a href="#news">News</a></li>
-      <li><a href="#path">Experience</a></li>
-      <li><a href="#skills">Skills</a></li>
-      <li><a href="#about">About</a></li>
-      <li><a href="#yoga">Yoga</a></li>
+      <li><a href="#home">Home</a></li>
+      <li><a href="#research-and-publications">Research &amp; Publications</a></li>
+      <li><a href="#teaching-and-mentoring">Teaching &amp; Mentoring</a></li>
+      <li><a href="#experience-and-about">Experience &amp; About me</a></li>
+      <li><a href="#beyond-research">Beyond research</a></li>
       <li><a href="#contact">Contact</a></li>
     </ul>
   </div>
 </nav>
 
+<main>
+<div class="view" id="home" data-title="Home">
 <header class="hero" id="top">
   <img class="sat" src="photos/hero-delta-goes16.jpg" width="1920" height="1080" alt="" fetchpriority="high">
   <div class="shade"></div>
@@ -297,7 +301,6 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:10px 24px;justify-content:space-bet
   </div>
 </header>
 
-<main>
 <section class="band" id="highlights" style="background:var(--tint)">
   <div class="wrap">
     <h2>Highlights</h2>
@@ -329,6 +332,24 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:10px 24px;justify-content:space-bet
     </div>
   </div>
 </section>
+
+<section class="band" id="news">
+  <div class="wrap">
+    <h2>In the news</h2>
+    <ul class="plist">
+      <li><span class="t"><a href="https://www.mtu.edu/ttoday/?issue=2026-04-13#geeta-nain-wins-first-place-for-outstanding-student-poster-at-ams-conference">Geeta Nain wins first place for outstanding student poster at AMS conference</a></span><span class="chip">Tech Today</span><span class="a">Michigan Tech · <time datetime="2026-04-13">April 13, 2026</time></span></li>
+      <li><span class="t"><a href="https://www.mtu.edu/ttoday/?issue=2025-04-03#meet-the-grc-2025-winners">Meet the GRC 2025 winners</a></span><span class="chip">Tech Today</span><span class="a">Michigan Tech · <time datetime="2025-04-03">April 3, 2025</time></span></li>
+      <li><span class="t"><a href="https://www.mtu.edu/ttoday/?issue=2024-10-25#in-the-news">Michigan Tech in the news</a></span><span class="chip">Tech Today</span><span class="a">Michigan Tech · <time datetime="2024-10-25">October 25, 2024</time></span></li>
+    </ul>
+  </div>
+</section>
+</div>
+
+<div class="view" id="research-and-publications" data-title="Research &amp; Publications">
+<div class="vhead"><div class="wrap">
+  <h1>Research &amp; Publications</h1>
+  <ul aria-label="On this page"><li><a href="#research">Research</a></li><li><a href="#agenda">Where the research goes next</a></li><li><a href="#publications">Publications</a></li><li><a href="#talks">Talks</a></li><li><a href="#honors">Honors and awards</a></li><li><a href="#path">From industry to physics</a></li></ul>
+</div></div>
 
 <section class="band" id="research">
   <div class="wrap">
@@ -395,6 +416,107 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:10px 24px;justify-content:space-bet
   </div>
 </section>
 
+<section class="band" id="publications">
+  <div class="wrap">
+    <h2>Publications</h2>
+    <p class="lead" style="margin-top:14px">Papers from my doctoral and postdoctoral research.</p>
+
+    <div class="pgroup">
+      <p class="glabel">Published</p>
+      <ul class="plist">
+        <li><span class="t"><a href="https://doi.org/10.5194/wes-11-1321-2026">Fully coupled, high-resolution atmosphere–ocean–wave simulations of the offshore wind energy environment during Hurricane Henri (2021)</a></span><span class="chip">Wind Energy Science</span><span class="a">Jung C., Xue P., Huang C., Pringle W., Biswas M., Nain G., Wang J. (2026). 11(4), 1321–1341</span></li>
+      </ul>
+    </div>
+    <div class="pgroup">
+      <p class="glabel">Submitted</p>
+      <ul class="plist">
+        <li><span class="t">Propagation of parametric tropical-cyclone wind-structure biases into storm-surge estimates</span><span class="chip">JGR: Oceans</span><span class="a">Nain G., Pringle W., Xue P., Wang J. (2026)</span></li>
+        <li><span class="t">Assessing student competency gains in a field-based meteorological measurements course</span><span class="chip">BAMS</span><span class="a">Desai A. R., Perlinger J., Rowe A., Brueshaber S., Chaudhry S. K., Nain G., Wagner T. J., Hallar A. G. (2026)</span></li>
+      </ul>
+    </div>
+    <div class="pgroup">
+      <p class="glabel">Manuscripts ready for submission</p>
+      <ul class="plist">
+        <li><span class="t">Physics-Guided Multimodal Learning of Tropical Cyclone Wind Structure from Airborne Radar and Satellite Observations</span><span class="chip">JGR: Machine Learning and Computation</span><span class="a">Nain G., Xue P., Pringle W., Witte M., Kumar S. · Presented at AGU26 (NH43C-2483)</span></li>
+        <li><span class="t">Coupled ocean–wave–atmosphere feedbacks shaping hurricane wind structure</span><span class="chip">JGR: Atmospheres</span><span class="a">Nain G., Xue P., Pringle W., Huang C., Jung C., Wang J., Shaw R. A. · First Place, AMS Hurricanes Conference 2026</span></li>
+      </ul>
+    </div>
+    <div class="pgroup">
+      <p class="glabel">Technical reports</p>
+      <ul class="plist">
+        <li><span class="t">Updates on the Hurricane Risk Calculator: App capabilities, risk messaging, and pilot testing</span><span class="chip">UCAR report</span><span class="a">Vigh J. L., Smith D. J., Hahn D. T., … Nain G., et al. (2025)</span></li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section class="band" id="talks" style="background:var(--tint)">
+  <div class="wrap">
+    <h2>Talks and conference presentations</h2>
+    <div class="talks">
+      <div class="photostack">
+      <figure class="photo" id="talk-photo">
+        <img src="photos/nawea2025.jpg" width="639" height="720" alt="Geeta Nain beside the NAWEA/WindTech 2025 welcome banner at the University of Texas at Dallas" loading="lazy">
+        <figcaption>NAWEA/WindTech 2025, Dallas, Texas, where I presented multi-storm results on ocean and wave feedbacks on hurricane winds.</figcaption>
+      </figure>
+      <figure class="photo">
+        <img class="wide" src="photos/ams2026-poster.jpg" width="1100" height="825" alt="Geeta Nain presenting her poster on coupled atmosphere–ocean–wave feedbacks in Hurricane Delta at the AMS Hurricane Conference 2026" loading="lazy">
+        <figcaption>37th AMS Conference on Hurricanes and Tropical Meteorology, 2026, with the Hurricane Delta poster that won first place.</figcaption>
+      </figure>
+      </div>
+      <ol class="tl">
+        <li><span class="yr">2026</span><div><b>AGU Fall Meeting</b><span>Physics-guided multimodal learning of tropical-cyclone wind structure from airborne radar and satellite observations (poster NH43C-2483).</span></div></li>
+        <li><span class="yr">2026</span><div><b>37th AMS Conference on Hurricanes and Tropical Meteorology</b><span>Coupled ocean–wave–atmosphere feedbacks shaping the wind structure of Hurricane Delta (2020), first-place student poster. Leveraging synthetic aperture radar and machine learning to refine tropical-cyclone surface winds (oral).</span></div></li>
+        <li><span class="yr">2025</span><div><b>NAWEA/WindTech 2025, Dallas (pictured)</b><span>Ocean and wave-induced feedback on hurricane wind structure: multi-storm insights on wind hazards (oral).</span></div></li>
+        <li><span class="yr">2025</span><div><b>105th AMS Annual Meeting</b><span>Large-scale control of extreme tropical-cyclone seasons in the North Atlantic (poster).</span></div></li>
+        <li><span class="yr">2024</span><div><b>AGU · AMS · Hurricane Risk symposium</b><span>Parametric wind forcing and modeled storm surge (oral). Extreme winds at turbine hub height. Dynamic steering-flow track uncertainty (AMS AOFD). Parametric and ML approaches for offshore hurricane winds.</span></div></li>
+        <li><span class="yr">2022–23</span><div><b>AGU · AMS</b><span>Physical consistency of synthetic tracks. Role of background flow in hurricane surge risk (AGU oral). Sensitivity of verification metrics to sharpness and correlation (AMS oral).</span></div></li>
+      </ol>
+    </div>
+
+    <h3 class="subhead" id="honors">Honors and awards</h3>
+    <div class="honors">
+      <div class="honor"><b>Graduate Research Fellowship</b><span>Argonne National Laboratory, supporting doctoral research 2022–2026</span></div>
+      <div class="honor top"><b>First Place, Outstanding Student Poster</b><span>37th AMS Conference on Hurricanes and Tropical Meteorology, 2026, coupled feedbacks in Hurricane Delta</span></div>
+      <div class="honor"><b>First Place, Graduate Research Colloquium</b><span>Michigan Tech poster competition, 2025 · <a href="https://www.mtu.edu/ttoday/?issue=2025-04-03#meet-the-grc-2025-winners" style="color:inherit">Tech Today announcement</a></span></div>
+      <div class="honor"><b>Finalist, Three Minute Thesis (3MT)</b><span>Michigan Tech, 2024; top 10 again in 2025</span></div>
+      <div class="honor"><b>Outstanding GDSP Student</b><span>GeoData Science for Professionals, Purdue EAPS, 2023</span></div>
+      <div class="honor"><b>Ross Fellowship</b><span>Purdue University, 2018–2022</span></div>
+      <div class="honor"><b>First Place, One-Minute Thesis</b><span>Earth, Atmospheric and Planetary Sciences, Purdue, 2019</span></div>
+    </div>
+    <div class="awardpics">
+      <figure><img src="photos/ams2026-certificate.jpg" width="700" height="942" alt="Geeta holding her AMS First Place Outstanding Student Poster Presentation certificate" loading="lazy"><figcaption>AMS first-place student poster certificate, 2026.</figcaption></figure>
+      <figure><img src="photos/ams2026-awardees.jpg" width="1100" height="825" alt="Student award winners holding certificates on stage at the 37th AMS Conference on Hurricanes and Tropical Meteorology" loading="lazy"><figcaption>With fellow student award winners at the 37th AMS Conference on Hurricanes and Tropical Meteorology.</figcaption></figure>
+      <figure><img src="photos/colloquium2025.jpg" width="700" height="1050" alt="Geeta explaining her hurricane boundary-layer poster at the Michigan Tech Graduate Research Colloquium" loading="lazy"><figcaption>Graduate Research Colloquium, Michigan Tech, 2025 (first place).</figcaption></figure>
+    </div>
+    <div class="awardpics two">
+      <figure><img src="photos/colloquium2025-winners.jpg" width="1100" height="740" alt="Geeta Nain with the second- and third-place winners at the Michigan Tech Graduate Research Colloquium, each holding a certificate" loading="lazy"><figcaption><b>Geeta Nain won first prize</b> at Michigan Tech's Graduate Research Colloquium, 2025, pictured with the second- and third-place winners.</figcaption></figure>
+      <figure><img src="photos/ams2026-certificate-scan.jpg" width="1100" height="850" alt="AMS certificate: First Place Outstanding Student Poster Presentation presented to Geeta Nain, MTU, for Coupled Ocean-Wave-Atmosphere Feedbacks Shaping Wind Structure of Hurricane Delta (2020), 37th Conference on Hurricanes and Tropical Meteorology, March 30 to April 3, 2026" loading="lazy"><figcaption>AMS certificate, 37th Conference on Hurricanes and Tropical Meteorology, 2026.</figcaption></figure>
+      <figure><img src="photos/3mt-presenting.jpg" width="1200" height="800" alt="Geeta explaining how ocean-wave-atmosphere interaction shapes hurricane winds during her 3MT talk" loading="lazy"><figcaption>Explaining how ocean, waves and atmosphere shape hurricane winds.</figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<section class="band" id="path">
+  <div class="wrap">
+    <h2>From industry models to the physics behind them</h2>
+    <div class="path">
+      <div class="stop"><span class="yr">2014–2018</span><h3>Moody's RMS</h3><p>Senior Modeling Analyst. Hazard components for North Atlantic hurricane and Asia-Pacific typhoon models; wind fields for 10,000-year event sets; MIKE 21 surge.</p></div>
+      <div class="stop"><span class="yr">2018–2022</span><h3>Purdue University</h3><p>Research Assistant. Statistical track models; probabilistic forecasts with NCAR RAL; mid-century U.S. surge risk with Argonne and industry.</p></div>
+      <div class="stop"><span class="yr">2022–2026</span><h3>Michigan Tech and Argonne</h3><p>Predoctoral research appointee. Parametric wind evaluation, coupled WRF–FVCOM–SWAN modeling, TempestExtremes tracking, 13-run Hurricane Maria WRF study and physics-guided ML.</p></div>
+      <div class="stop now"><span class="yr">2026–</span><h3>Naval Postgraduate School</h3><p>ORISE postdoc. SAR retrievals of surface winds in convective cold pools, physics-informed ML for hurricane winds, diffusion models on ALCF Aurora.</p></div>
+    </div>
+  </div>
+</section>
+
+</div>
+
+<div class="view" id="teaching-and-mentoring" data-title="Teaching &amp; Mentoring">
+<div class="vhead"><div class="wrap">
+  <h1>Teaching &amp; Mentoring</h1>
+  <ul aria-label="On this page"><li><a href="#teaching">Teaching</a></li><li><a href="#mentoring">Professional development and mentoring</a></li></ul>
+</div></div>
+
 <section class="band" id="teaching">
   <div class="wrap">
     <h2>A passion for teaching weather the way it is forecast and used</h2>
@@ -455,7 +577,7 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:10px 24px;justify-content:space-bet
   </div>
 </section>
 
-<section class="band" id="mentoring">
+<section class="band" id="mentoring" style="background:var(--tint)">
   <div class="wrap">
     <h2>Professional development and mentoring</h2>
     <p class="lead" style="margin-top:14px">From 2025 to 2026, Geeta Nain served as Professional Development Chair of Michigan Tech's Graduate Student Government and led the committee that planned workshops for graduate students across campus. The goal was simple: help grad students grow as teachers, leaders and people, not only as researchers.</p>
@@ -483,118 +605,38 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:10px 24px;justify-content:space-bet
   </div>
 </section>
 
-<section class="band pubs" id="publications" style="background:var(--tint)">
+</div>
+
+<div class="view" id="experience-and-about" data-title="Experience &amp; About me">
+<div class="vhead"><div class="wrap">
+  <h1>Experience &amp; About me</h1>
+  <ul aria-label="On this page"><li><a href="#about">About</a></li><li><a href="#partners">Interdisciplinary research</a></li><li><a href="#skills">Technical skills</a></li></ul>
+</div></div>
+
+<section class="band" id="about">
   <div class="wrap">
-    <h2>Selected work</h2>
-    <p class="lead" style="margin-top:14px">Papers, talks and recognition from my doctoral and postdoctoral research.</p>
-
-    <h3 class="subhead">Papers</h3>
-    <div class="pgroup">
-      <p class="glabel">Published</p>
-      <ul class="plist">
-        <li><span class="t"><a href="https://doi.org/10.5194/wes-11-1321-2026">Fully coupled, high-resolution atmosphere–ocean–wave simulations of the offshore wind energy environment during Hurricane Henri (2021)</a></span><span class="chip">Wind Energy Science</span><span class="a">Jung C., Xue P., Huang C., Pringle W., Biswas M., Nain G., Wang J. (2026). 11(4), 1321–1341</span></li>
-      </ul>
-    </div>
-    <div class="pgroup">
-      <p class="glabel">Submitted</p>
-      <ul class="plist">
-        <li><span class="t">Propagation of parametric tropical-cyclone wind-structure biases into storm-surge estimates</span><span class="chip">JGR: Oceans</span><span class="a">Nain G., Pringle W., Xue P., Wang J. (2026)</span></li>
-        <li><span class="t">Assessing student competency gains in a field-based meteorological measurements course</span><span class="chip">BAMS</span><span class="a">Desai A. R., Perlinger J., Rowe A., Brueshaber S., Chaudhry S. K., Nain G., Wagner T. J., Hallar A. G. (2026)</span></li>
-      </ul>
-    </div>
-    <div class="pgroup">
-      <p class="glabel">Manuscripts ready for submission</p>
-      <ul class="plist">
-        <li><span class="t">Physics-Guided Multimodal Learning of Tropical Cyclone Wind Structure from Airborne Radar and Satellite Observations</span><span class="chip">JGR: Machine Learning and Computation</span><span class="a">Nain G., Xue P., Pringle W., Witte M., Kumar S. · Presented at AGU26 (NH43C-2483)</span></li>
-        <li><span class="t">Coupled ocean–wave–atmosphere feedbacks shaping hurricane wind structure</span><span class="chip">JGR: Atmospheres</span><span class="a">Nain G., Xue P., Pringle W., Huang C., Jung C., Wang J., Shaw R. A. · First Place, AMS Hurricanes Conference 2026</span></li>
-      </ul>
-    </div>
-    <div class="pgroup">
-      <p class="glabel">Technical reports</p>
-      <ul class="plist">
-        <li><span class="t">Updates on the Hurricane Risk Calculator: App capabilities, risk messaging, and pilot testing</span><span class="chip">UCAR report</span><span class="a">Vigh J. L., Smith D. J., Hahn D. T., … Nain G., et al. (2025)</span></li>
-      </ul>
-    </div>
-
-    <h3 class="subhead">Talks and conference presentations</h3>
-    <div class="talks">
-      <div class="photostack">
-      <figure class="photo" id="talk-photo">
-        <img src="photos/nawea2025.jpg" width="639" height="720" alt="Geeta Nain beside the NAWEA/WindTech 2025 welcome banner at the University of Texas at Dallas" loading="lazy">
-        <figcaption>NAWEA/WindTech 2025, Dallas, Texas, where I presented multi-storm results on ocean and wave feedbacks on hurricane winds.</figcaption>
-      </figure>
-      <figure class="photo">
-        <img class="wide" src="photos/ams2026-poster.jpg" width="1100" height="825" alt="Geeta Nain presenting her poster on coupled atmosphere–ocean–wave feedbacks in Hurricane Delta at the AMS Hurricane Conference 2026" loading="lazy">
-        <figcaption>37th AMS Conference on Hurricanes and Tropical Meteorology, 2026, with the Hurricane Delta poster that won first place.</figcaption>
-      </figure>
+    <h2>About</h2>
+    <div class="about">
+      <div>
+        <p>I'm an atmospheric scientist who studies how hurricanes are represented in the models that drive coastal risk decisions. My path into research began in industry: as a Senior Modeling Analyst at Moody's RMS, I developed and calibrated hazard components for operational hurricane and typhoon catastrophe models.</p>
+        <p>That work raised the questions behind my PhD at Michigan Technological University, in collaboration with Argonne National Laboratory. My dissertation, <em>Advancing Hurricane Wind Modeling: Parametric Evaluation, Ocean–Wave Interactions, and Machine Learning–Based Bias Correction</em>, follows wind-structure errors from radar and satellite observations through coupled physics to storm-surge risk.</p>
+        <p>Today I am an ORISE postdoctoral researcher at the Naval Postgraduate School in Monterey, where I work on satellite wind retrievals and physics-informed machine learning.</p>
+        <p>I care about research that people can use. As a Distinguished Toastmaster and Professional Development Chair of Michigan Tech's Graduate Student Government, I led programs on research communication and careers, and with Women in Engineering and Women in Physics I organized coding sessions and resilience initiatives.</p>
       </div>
-      <ol class="tl">
-        <li><span class="yr">2026</span><div><b>AGU Fall Meeting</b><span>Physics-guided multimodal learning of tropical-cyclone wind structure from airborne radar and satellite observations (poster NH43C-2483).</span></div></li>
-        <li><span class="yr">2026</span><div><b>37th AMS Conference on Hurricanes and Tropical Meteorology</b><span>Coupled ocean–wave–atmosphere feedbacks shaping the wind structure of Hurricane Delta (2020), first-place student poster. Leveraging synthetic aperture radar and machine learning to refine tropical-cyclone surface winds (oral).</span></div></li>
-        <li><span class="yr">2025</span><div><b>NAWEA/WindTech 2025, Dallas (pictured)</b><span>Ocean and wave-induced feedback on hurricane wind structure: multi-storm insights on wind hazards (oral).</span></div></li>
-        <li><span class="yr">2025</span><div><b>105th AMS Annual Meeting</b><span>Large-scale control of extreme tropical-cyclone seasons in the North Atlantic (poster).</span></div></li>
-        <li><span class="yr">2024</span><div><b>AGU · AMS · Hurricane Risk symposium</b><span>Parametric wind forcing and modeled storm surge (oral). Extreme winds at turbine hub height. Dynamic steering-flow track uncertainty (AMS AOFD). Parametric and ML approaches for offshore hurricane winds.</span></div></li>
-        <li><span class="yr">2022–23</span><div><b>AGU · AMS</b><span>Physical consistency of synthetic tracks. Role of background flow in hurricane surge risk (AGU oral). Sensitivity of verification metrics to sharpness and correlation (AMS oral).</span></div></li>
-      </ol>
-    </div>
-
-    <h3 class="subhead" id="news">In the news</h3>
-    <ul class="plist">
-      <li><span class="t"><a href="https://www.mtu.edu/ttoday/?issue=2026-04-13#geeta-nain-wins-first-place-for-outstanding-student-poster-at-ams-conference">Geeta Nain wins first place for outstanding student poster at AMS conference</a></span><span class="chip">Tech Today</span><span class="a">Michigan Tech · <time datetime="2026-04-13">April 13, 2026</time></span></li>
-      <li><span class="t"><a href="https://www.mtu.edu/ttoday/?issue=2025-04-03#meet-the-grc-2025-winners">Meet the GRC 2025 winners</a></span><span class="chip">Tech Today</span><span class="a">Michigan Tech · <time datetime="2025-04-03">April 3, 2025</time></span></li>
-      <li><span class="t"><a href="https://www.mtu.edu/ttoday/?issue=2024-10-25#in-the-news">Michigan Tech in the news</a></span><span class="chip">Tech Today</span><span class="a">Michigan Tech · <time datetime="2024-10-25">October 25, 2024</time></span></li>
-    </ul>
-
-    <h3 class="subhead">Honors and awards</h3>
-    <div class="honors">
-      <div class="honor"><b>Graduate Research Fellowship</b><span>Argonne National Laboratory, supporting doctoral research 2022–2026</span></div>
-      <div class="honor top"><b>First Place, Outstanding Student Poster</b><span>37th AMS Conference on Hurricanes and Tropical Meteorology, 2026, coupled feedbacks in Hurricane Delta</span></div>
-      <div class="honor"><b>First Place, Graduate Research Colloquium</b><span>Michigan Tech poster competition, 2025 · <a href="https://www.mtu.edu/ttoday/?issue=2025-04-03#meet-the-grc-2025-winners" style="color:inherit">Tech Today announcement</a></span></div>
-      <div class="honor"><b>Finalist, Three Minute Thesis (3MT)</b><span>Michigan Tech, 2024; top 10 again in 2025</span></div>
-      <div class="honor"><b>Outstanding GDSP Student</b><span>GeoData Science for Professionals, Purdue EAPS, 2023</span></div>
-      <div class="honor"><b>Ross Fellowship</b><span>Purdue University, 2018–2022</span></div>
-      <div class="honor"><b>First Place, One-Minute Thesis</b><span>Earth, Atmospheric and Planetary Sciences, Purdue, 2019</span></div>
-    </div>
-    <div class="awardpics">
-      <figure><img src="photos/ams2026-certificate.jpg" width="700" height="942" alt="Geeta holding her AMS First Place Outstanding Student Poster Presentation certificate" loading="lazy"><figcaption>AMS first-place student poster certificate, 2026.</figcaption></figure>
-      <figure><img src="photos/ams2026-awardees.jpg" width="1100" height="825" alt="Student award winners holding certificates on stage at the 37th AMS Conference on Hurricanes and Tropical Meteorology" loading="lazy"><figcaption>With fellow student award winners at the 37th AMS Conference on Hurricanes and Tropical Meteorology.</figcaption></figure>
-      <figure><img src="photos/colloquium2025.jpg" width="700" height="1050" alt="Geeta explaining her hurricane boundary-layer poster at the Michigan Tech Graduate Research Colloquium" loading="lazy"><figcaption>Graduate Research Colloquium, Michigan Tech, 2025 (first place).</figcaption></figure>
-    </div>
-    <div class="awardpics two">
-      <figure><img src="photos/colloquium2025-winners.jpg" width="1100" height="740" alt="Geeta Nain with the second- and third-place winners at the Michigan Tech Graduate Research Colloquium, each holding a certificate" loading="lazy"><figcaption><b>Geeta Nain won first prize</b> at Michigan Tech's Graduate Research Colloquium, 2025, pictured with the second- and third-place winners.</figcaption></figure>
-      <figure><img src="photos/ams2026-certificate-scan.jpg" width="1100" height="850" alt="AMS certificate: First Place Outstanding Student Poster Presentation presented to Geeta Nain, MTU, for Coupled Ocean-Wave-Atmosphere Feedbacks Shaping Wind Structure of Hurricane Delta (2020), 37th Conference on Hurricanes and Tropical Meteorology, March 30 to April 3, 2026" loading="lazy"><figcaption>AMS certificate, 37th Conference on Hurricanes and Tropical Meteorology, 2026.</figcaption></figure>
-      <figure><img src="photos/3mt-presenting.jpg" width="1200" height="800" alt="Geeta explaining how ocean-wave-atmosphere interaction shapes hurricane winds during her 3MT talk" loading="lazy"><figcaption>Explaining how ocean, waves and atmosphere shape hurricane winds.</figcaption></figure>
+      <div class="side">
+      <img class="headshot" src="photos/headshot.jpg" width="200" height="182" alt="Portrait of Dr. Geeta Nain">
+      <ul class="edu">
+        <li><b>Ph.D., Atmospheric Science</b><span>Michigan Technological University, defended August 2026</span></li>
+        <li><b>Professional M.S., Geodata Science</b><span>Purdue University, 2022 · Computational Interdisciplinary Graduate Certificate</span></li>
+        <li><b>M.Tech., Earth System Science and Technology</b><span>IIT Kharagpur, 2014 · Thesis: statistical downscaling of Indian summer monsoon rainfall</span></li>
+        <li><b>B.Tech., Aeronautical Engineering</b><span>BBDNIT Lucknow, 2012</span></li>
+      </ul>
+      </div>
     </div>
   </div>
 </section>
 
-<section class="band" id="path">
-  <div class="wrap">
-    <h2>From industry models to the physics behind them</h2>
-    <div class="path">
-      <div class="stop"><span class="yr">2014–2018</span><h3>Moody's RMS</h3><p>Senior Modeling Analyst. Hazard components for North Atlantic hurricane and Asia-Pacific typhoon models; wind fields for 10,000-year event sets; MIKE 21 surge.</p></div>
-      <div class="stop"><span class="yr">2018–2022</span><h3>Purdue University</h3><p>Research Assistant. Statistical track models; probabilistic forecasts with NCAR RAL; mid-century U.S. surge risk with Argonne and industry.</p></div>
-      <div class="stop"><span class="yr">2022–2026</span><h3>Michigan Tech and Argonne</h3><p>Predoctoral research appointee. Parametric wind evaluation, coupled WRF–FVCOM–SWAN modeling, TempestExtremes tracking, 13-run Hurricane Maria WRF study and physics-guided ML.</p></div>
-      <div class="stop now"><span class="yr">2026–</span><h3>Naval Postgraduate School</h3><p>ORISE postdoc. SAR retrievals of surface winds in convective cold pools, physics-informed ML for hurricane winds, diffusion models on ALCF Aurora.</p></div>
-    </div>
-  </div>
-</section>
-
-<section class="band" id="skills" style="background:var(--tint)">
-  <div class="wrap">
-    <h2>Technical skills</h2>
-    <div class="skgrid">
-      <div class="sk"><h3>Numerical modeling</h3><ul class="tags"><li>WRF</li><li>WRF–FVCOM–SWAN</li><li>ADCIRC</li><li>FVCOM</li><li>SWAN</li><li>MIKE 21</li><li>CLIMADA</li><li>Parametric wind models</li><li>Stochastic track models</li></ul></div>
-      <div class="sk"><h3>Machine learning and AI</h3><ul class="tags"><li>PyTorch</li><li>TensorFlow</li><li>XGBoost</li><li>Neural networks</li><li>Hybrid physics–ML</li><li>Diffusion models</li><li>SHAP</li><li>Storm-held-out validation</li></ul></div>
-      <div class="sk"><h3>Observations and data</h3><ul class="tags"><li>Airborne Tail Doppler Radar</li><li>Satellite SAR</li><li>ERA5</li><li>IMERG</li><li>NOAA tide gauges</li><li>NetCDF</li><li>HDF5</li></ul></div>
-      <div class="sk"><h3>Programming</h3><ul class="tags"><li>Python (xarray, pandas, NumPy, Cartopy)</li><li>C++</li><li>Fortran</li><li>R</li><li>MATLAB</li><li>Bash</li><li>SQL</li><li>Git</li></ul></div>
-      <div class="sk"><h3>High-performance computing</h3><ul class="tags"><li>NREL Kestrel</li><li>ALCF Polaris</li><li>ALCF Aurora</li><li>MPI</li><li>SLURM</li><li>Ensemble workflows</li></ul></div>
-      <div class="sk"><h3>Forecasting, verification and risk</h3><ul class="tags"><li>METplus</li><li>AWIPS</li><li>GEMPAK</li><li>TempestExtremes</li><li>TECA</li><li>RiskLink</li><li>ArcGIS</li><li>QGIS</li><li>Return-period mapping</li></ul></div>
-    </div>
-  </div>
-</section>
-
-<section class="band" id="partners">
+<section class="band" id="partners" style="background:var(--tint)">
   <div class="wrap">
     <h2>Interdisciplinary research across national labs, industry and academia</h2>
     <p class="lead" style="margin-top:14px">The same question has followed me through each setting: where do models of extreme weather go wrong, and does it matter for the people who use them?</p>
@@ -645,33 +687,30 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:10px 24px;justify-content:space-bet
   </div>
 </section>
 
-<section class="band" id="about" style="background:var(--tint)">
+<section class="band" id="skills">
   <div class="wrap">
-    <h2>About</h2>
-    <div class="about">
-      <div>
-        <p>I'm an atmospheric scientist who studies how hurricanes are represented in the models that drive coastal risk decisions. My path into research began in industry: as a Senior Modeling Analyst at Moody's RMS, I developed and calibrated hazard components for operational hurricane and typhoon catastrophe models.</p>
-        <p>That work raised the questions behind my PhD at Michigan Technological University, in collaboration with Argonne National Laboratory. My dissertation, <em>Advancing Hurricane Wind Modeling: Parametric Evaluation, Ocean–Wave Interactions, and Machine Learning–Based Bias Correction</em>, follows wind-structure errors from radar and satellite observations through coupled physics to storm-surge risk.</p>
-        <p>Today I am an ORISE postdoctoral researcher at the Naval Postgraduate School in Monterey, where I work on satellite wind retrievals and physics-informed machine learning.</p>
-        <p>I care about research that people can use. As a Distinguished Toastmaster and Professional Development Chair of Michigan Tech's Graduate Student Government, I led programs on research communication and careers, and with Women in Engineering and Women in Physics I organized coding sessions and resilience initiatives.</p>
-      </div>
-      <div class="side">
-      <img class="headshot" src="photos/headshot.jpg" width="200" height="182" alt="Portrait of Dr. Geeta Nain">
-      <ul class="edu">
-        <li><b>Ph.D., Atmospheric Science</b><span>Michigan Technological University, defended August 2026</span></li>
-        <li><b>Professional M.S., Geodata Science</b><span>Purdue University, 2022 · Computational Interdisciplinary Graduate Certificate</span></li>
-        <li><b>M.Tech., Earth System Science and Technology</b><span>IIT Kharagpur, 2014 · Thesis: statistical downscaling of Indian summer monsoon rainfall</span></li>
-        <li><b>B.Tech., Aeronautical Engineering</b><span>BBDNIT Lucknow, 2012</span></li>
-      </ul>
-      </div>
+    <h2>Technical skills</h2>
+    <div class="skgrid">
+      <div class="sk"><h3>Numerical modeling</h3><ul class="tags"><li>WRF</li><li>WRF–FVCOM–SWAN</li><li>ADCIRC</li><li>FVCOM</li><li>SWAN</li><li>MIKE 21</li><li>CLIMADA</li><li>Parametric wind models</li><li>Stochastic track models</li></ul></div>
+      <div class="sk"><h3>Machine learning and AI</h3><ul class="tags"><li>PyTorch</li><li>TensorFlow</li><li>XGBoost</li><li>Neural networks</li><li>Hybrid physics–ML</li><li>Diffusion models</li><li>SHAP</li><li>Storm-held-out validation</li></ul></div>
+      <div class="sk"><h3>Observations and data</h3><ul class="tags"><li>Airborne Tail Doppler Radar</li><li>Satellite SAR</li><li>ERA5</li><li>IMERG</li><li>NOAA tide gauges</li><li>NetCDF</li><li>HDF5</li></ul></div>
+      <div class="sk"><h3>Programming</h3><ul class="tags"><li>Python (xarray, pandas, NumPy, Cartopy)</li><li>C++</li><li>Fortran</li><li>R</li><li>MATLAB</li><li>Bash</li><li>SQL</li><li>Git</li></ul></div>
+      <div class="sk"><h3>High-performance computing</h3><ul class="tags"><li>NREL Kestrel</li><li>ALCF Polaris</li><li>ALCF Aurora</li><li>MPI</li><li>SLURM</li><li>Ensemble workflows</li></ul></div>
+      <div class="sk"><h3>Forecasting, verification and risk</h3><ul class="tags"><li>METplus</li><li>AWIPS</li><li>GEMPAK</li><li>TempestExtremes</li><li>TECA</li><li>RiskLink</li><li>ArcGIS</li><li>QGIS</li><li>Return-period mapping</li></ul></div>
     </div>
   </div>
 </section>
 
+</div>
+
+<div class="view" id="beyond-research" data-title="Beyond research">
+<div class="vhead"><div class="wrap">
+  <h1>Beyond research: yoga and mindfulness</h1>
+</div></div>
+
 <section class="band" id="yoga">
   <div class="wrap">
-    <h2>Beyond research: yoga and mindfulness</h2>
-    <p class="lead" style="margin-top:14px">Yoga is part of how I stay balanced, and I enjoy sharing it. At Michigan Tech I offered "Mindfulness with YoGeeta", a session on balance, focus and purpose, with the Graduate Student Government and Women in Physics. In November 2026 I completed a 200-hour yoga teacher certification in Hatha and Vinyasa yoga with YogaRenew, a Yoga Alliance registered school.</p>
+    <p class="lead">Yoga is part of how I stay balanced, and I enjoy sharing it. At Michigan Tech I offered "Mindfulness with YoGeeta", a session on balance, focus and purpose, with the Graduate Student Government and Women in Physics. In November 2026 I completed a 200-hour yoga teacher certification in Hatha and Vinyasa yoga with YogaRenew, a Yoga Alliance registered school.</p>
     <div class="gallery">
       <figure><img src="photos/yoga-poster.jpg" width="900" height="1200" style="object-position:50% 0" alt="Poster for Mindfulness with YoGeeta, January 29, 2026, presented by the GSG Professional Development Committee with Women in Physics and the Center for Student Mental Health and Well-Being, with clinical counselor Amanda Schwass" loading="lazy"><figcaption>Mindfulness with YoGeeta, Michigan Tech, January 29, 2026</figcaption></figure>
       <figure><img src="photos/yoga-leading-mtu.jpg" width="1000" height="832" style="object-position:38% 50%" alt="Geeta seated on a yoga mat with a microphone, guiding a mindfulness session at Michigan Tech" loading="lazy"><figcaption>Leading the mindfulness session at Michigan Tech</figcaption></figure>
@@ -683,6 +722,8 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:10px 24px;justify-content:space-bet
     <figure class="cert"><img src="photos/yoga-certificate.jpg" width="1100" height="801" alt="YogaRenew 200 Hour Yoga Teacher Certification in Hatha and Vinyasa Yoga awarded to Geeta Nain, November 20, 2026" loading="lazy"><figcaption>200-hour yoga teacher certification, YogaRenew (RYS 200), November 2026</figcaption></figure>
   </div>
 </section>
+
+</div>
 
 <section class="band contact" id="contact">
   <div class="wrap">
@@ -773,6 +814,25 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:10px 24px;justify-content:space-bet
   const nav=document.querySelector('nav');
   const pad=()=>{document.documentElement.style.scrollPaddingTop=nav.offsetHeight+20+'px'};
   new ResizeObserver(pad).observe(nav);pad();
+
+  // Tabs: show the view that holds the section named in the address, so old links like #yoga still work
+  const views=[...document.querySelectorAll('.view')],links=[...nav.querySelectorAll('ul a')],site=document.title;
+  let now=null;
+  const go=()=>{
+    const el=document.getElementById(location.hash.slice(1))||views[0];
+    const v=el.closest('.view')||now||views[0];   // Contact sits below every tab
+    const changed=v!==now;
+    if(changed){
+      now=v;views.forEach(x=>{x.hidden=x!==v});
+      links.forEach(a=>{if(a.hash==='#'+v.id)a.setAttribute('aria-current','page');else a.removeAttribute('aria-current')});
+      document.title=v===views[0]?site:v.dataset.title+' | '+site;
+    }
+    if(changed||el!==v){
+      if(el===v||el.id==='top')scrollTo({top:0,behavior:'instant'});
+      else el.scrollIntoView({behavior:changed?'instant':'auto'});
+    }else scrollTo({top:0});
+  };
+  addEventListener('hashchange',go);go();
 }
 </script>
 </body>
