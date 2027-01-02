@@ -258,6 +258,7 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:10px 24px;justify-content:space-bet
       <li><a href="#teaching">Teaching</a></li>
       <li><a href="#mentoring">Mentoring</a></li>
       <li><a href="#publications">Publications</a></li>
+      <li><a href="#news">News</a></li>
       <li><a href="#path">Experience</a></li>
       <li><a href="#skills">Skills</a></li>
       <li><a href="#about">About</a></li>
@@ -537,6 +538,13 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:10px 24px;justify-content:space-bet
       </ol>
     </div>
 
+    <h3 class="subhead" id="news">In the news</h3>
+    <ul class="plist">
+      <li><span class="t"><a href="https://www.mtu.edu/ttoday/?issue=2026-04-13#geeta-nain-wins-first-place-for-outstanding-student-poster-at-ams-conference">Geeta Nain wins first place for outstanding student poster at AMS conference</a></span><span class="chip">Tech Today</span><span class="a">Michigan Tech · <time datetime="2026-04-13">April 13, 2026</time></span></li>
+      <li><span class="t"><a href="https://www.mtu.edu/ttoday/?issue=2025-04-03#meet-the-grc-2025-winners">Meet the GRC 2025 winners</a></span><span class="chip">Tech Today</span><span class="a">Michigan Tech · <time datetime="2025-04-03">April 3, 2025</time></span></li>
+      <li><span class="t"><a href="https://www.mtu.edu/ttoday/?issue=2024-10-25#in-the-news">Michigan Tech in the news</a></span><span class="chip">Tech Today</span><span class="a">Michigan Tech · <time datetime="2024-10-25">October 25, 2024</time></span></li>
+    </ul>
+
     <h3 class="subhead">Honors and awards</h3>
     <div class="honors">
       <div class="honor"><b>Graduate Research Fellowship</b><span>Argonne National Laboratory, supporting doctoral research 2022–2026</span></div>
@@ -757,6 +765,14 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:10px 24px;justify-content:space-bet
   tabs.forEach((b,i)=>{b.addEventListener('click',()=>show(b));b.addEventListener('keydown',e=>{const d=e.key==='ArrowRight'?1:e.key==='ArrowLeft'?-1:0;if(d){const n=tabs[(i+d+tabs.length)%tabs.length];n.focus();show(n);}});});
   if(tabs.length)show(tabs[0]);
   document.querySelectorAll("a[data-tab]").forEach(a=>a.addEventListener("click",()=>{const t=document.getElementById(a.dataset.tab);if(t)show(t);}));
+}
+</script>
+<script>
+{
+  // Keep section headings clear of the sticky menu, which wraps to several rows on small screens
+  const nav=document.querySelector('nav');
+  const pad=()=>{document.documentElement.style.scrollPaddingTop=nav.offsetHeight+20+'px'};
+  new ResizeObserver(pad).observe(nav);pad();
 }
 </script>
 </body>
